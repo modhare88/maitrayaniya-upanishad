@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prapāṭhaka 4 — The Means of Attainment: Knowledge, Duty, Tapas, and the Forms of Brahman — Maitrāyaṇīya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Maitrāyaṇīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Maitrāyaṇīya</span><span class="bl-mr lang-mr">मैत्रायणीय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Prapāṭhaka 4 — The Means of Attainment: Knowledge, Duty, Tapas, and the Forms of Brahman</span><span class="bl-mr lang-mr">प्रपाठक 4 — प्राप्तीची साधने: ज्ञान, कर्तव्य, तप आणि ब्रह्माची रूपे</span></span>
+</div>
+<h1><span class="bl-en lang-en">Prapāṭhaka 4 — The Means of Attainment: Knowledge, Duty, Tapas, and the Forms of Brahman</span><span class="bl-mr lang-mr">प्रपाठक 4 — प्राप्तीची साधने: ज्ञान, कर्तव्य, तप आणि ब्रह्माची रूपे</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">चतुर्थः प्रपाठकः — मोक्षोपायः</div>
+<p class="meta">The Vālakhilyas ask the way out of bondage, and hear it: knowledge, one&#x27;s own duty and tapas, rising through purity and intelligence to meditation — and the gods of men&#x27;s worship are but the principal forms of the one Brahman · Khaṇḍas 4.1–4.6 &middot; 6 khaṇḍas</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Vālakhilyas, with all their passions under subjection, approach Kratu in utter amazement (4.1): &#x27;Worship to thee! Do thou teach us further; there is none other refuge for us. What is the manner by which the elemental soul, having escaped from this condition, attains to conjunction with the Soul?&#x27; The answer first darkens the picture it must cure (4.2). The elemental soul&#x27;s course cannot be stayed, as the waves of great rivers cannot, nor its advance towards death put back, like the tide of the sea; it is bound as a cripple by the bonds of good and evil consequences, bereft of liberty as a prisoner in his cell, full of fears as one who stands before his judge, intoxicated with delusion as one intoxicated with wine, driven hither and thither as one possessed, bitten by external objects as one bitten by a great serpent, blinded by passion as by the darkness of midnight, unsubstantial as the pith of the banana tree, changing its dress every moment as an actor, falsely fair as a painted wall. Sound, touch and the rest, though in themselves unreal, hold it fast.</p><p>Then the counteracting way is named (4.3): &#x27;This is the way to counteract the elemental soul — the understanding, true knowledge through the Veda, and the performance of one&#x27;s duties, the adherence to the orders of one&#x27;s caste; this is the canon of one&#x27;s duty; all else is worthless as the branch of a bush. By this way he possesses the Supreme; by all other ways he sinks downward.&#x27; And yet knowledge is not had without asceticism: &#x27;By ascetic observance purity is obtained, from purity is obtained intelligence, from intelligence is obtained meditation, and by meditation is the Soul obtained&#x27; — tapas is the ladder by which the counteracting way is climbed. The triad is gathered up in the khaṇḍa that follows (4.4): &#x27;&#x27;Brahman is,&#x27; thus spake one who knew the knowledge of Brahman; &#x27;this (asceticism) is the door to Brahman,&#x27; says he whose sin is purged away by ascetic observance; &#x27;Om is the greatness of Brahman,&#x27; says he who continually meditates thereon. Therefore by knowledge, by asceticism, and by meditation is Brahman obtained&#x27; — and the knower, possessed of this triad, enjoys a bliss indestructible, infinite and free of decay, released for ever from all that once overpowered him. Khaṇḍas 4.4–4.6 stand only in Cowell&#x27;s recension — the vulgate lacks them, though Hume translates them too — and their mūla is printed from Cowell&#x27;s edition, as their pages note.</p><p>The Vālakhilyas&#x27; last question (4.5) turns from the soul to the gods: &#x27;Agni, Vāyu, the Sun, Time which is Prāṇa, Food, Brahman, Rudra, Viṣṇu — some meditate on one of these, some on another; tell us which one of these is the best, for he shall be ours.&#x27; The answer (4.6) dissolves the question: &#x27;These are verily but the principal forms of the supreme, immortal, unembodied Brahman. Brahman verily is this all. These, which are but his principal forms, let a man meditate on, and worship as Brahman, and reject their individuality. Thence, becoming united with these, he wanders in higher and higher worlds, and at last, at the dissolution of the universe, he becomes absorbed in the Soul — in the Soul.&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वालखिल्य, सर्व विकार जिंकलेले, पूर्ण आश्चर्याने क्रतूकडे येतात (4.1): &#x27;तुला वंदन! आम्हाला पुढे शिकव; आम्हाला दुसरा आश्रय नाही. भूतात्मा या अवस्थेतून सुटून आत्म्याशी संयोग कसा मिळवतो, त्याची पद्धत कोणती?&#x27; उत्तर प्रथम ज्यावर उपाय करायचा आहे ते चित्र अधिक गडद करते (4.2). भूतात्म्याची गती थांबवता येत नाही, जसे मोठ्या नद्यांच्या लाटा थांबवता येत नाहीत, वा त्याची मृत्यूकडील प्रगती मागे टाकता येत नाही, समुद्राच्या भरतीप्रमाणे; तो सत्कर्मांच्या व दुष्कर्मांच्या बंधनांनी पांगळ्याप्रमाणे बांधलेला आहे, तुरुंगातील कैद्याप्रमाणे स्वातंत्र्यहीन, न्यायाधीशासमोर उभ्या असणाऱ्याप्रमाणे भीतीने भरलेला, मद्याने धुंद झाल्याप्रमाणे मोहाने धुंद, पिसाळलेल्याप्रमाणे इकडे-तिकडे नेला जाणारा, मोठ्या सर्पाने दंश केल्याप्रमाणे बाह्य विषयांनी दंशित, मध्यरात्रीच्या अंधाराप्रमाणे वासनेने आंधळा, केळीच्या सोपटाप्रमाणे निःसार, प्रत्येक क्षणी वेश बदलणाऱ्या नटाप्रमाणे, रंगवलेल्या भिंतीप्रमाणे खोटा सुंदर. शब्द, स्पर्श वगैरे, स्वतःमध्ये अवास्तव असूनही, त्याला घट्ट धरतात.</p><p>मग प्रतिकाराचा मार्ग सांगितला जातो (4.3): &#x27;भूतात्म्याचा प्रतिकार करण्याचा हा मार्ग आहे — वेदाद्वारे समज, खरे ज्ञान, आणि स्वतःच्या कर्तव्यांचे पालन, आपल्या वर्णाच्या आदेशांचे अनुसरण; हा आपल्या कर्तव्याचा नियम आहे; बाकी सर्व झुडुपाच्या फांदीप्रमाणे निरर्थक आहे. या मार्गाने तो परमाला मिळवतो; इतर सर्व मार्गांनी तो खाली घसरतो.&#x27; आणि तरीही तपाशिवाय ज्ञान मिळत नाही: &#x27;तपश्चर्येने शुद्धी मिळते, शुद्धीने बुद्धी मिळते, बुद्धीने ध्यान मिळते, आणि ध्यानाने आत्मा मिळतो&#x27; — तप ही शिडी आहे जिच्याने प्रतिकाराचा मार्ग चढला जातो. पुढील खंडात त्रिक एकत्र केले जाते (4.4): &#x27;&#x27;ब्रह्म आहे,&#x27; असे ब्रह्मज्ञान जाणणारा म्हणाला; &#x27;हे (तप) ब्रह्माचे दार आहे,&#x27; असे ज्याचे पाप तपश्चर्येने धुऊन गेले तो म्हणतो; &#x27;ॐ हे ब्रह्माचे महत्त्व आहे,&#x27; असे जो त्यावर सतत ध्यान करतो तो म्हणतो. म्हणून ज्ञानाने, तपाने व ध्यानाने ब्रह्म मिळते&#x27; — आणि ज्ञानी, या त्रिकाचा धनी, अविनाशी, अनंत व क्षयरहित आनंद भोगतो, एकेकाळी त्याला पराभूत करणाऱ्या सर्वांपासून कायमचा मुक्त. खंड 4.4–4.6 केवळ कॉवेलच्या आवृत्तीतच उभे आहेत — वल्गेटमध्ये ते नाहीत, तरीही ह्यूमही त्यांचे भाषांतर करतो — आणि त्यांचा मूलपाठ कॉवेलच्या आवृत्तीवरून छापला आहे, असे त्यांची पाने नोंदवतात.</p><p>वालखिल्यांचा शेवटचा प्रश्न (4.5) आत्म्याकडून देवांकडे वळतो: &#x27;अग्नी, वायू, सूर्य, प्राण असलेला काळ, अन्न, ब्रह्म, रुद्र, विष्णू — काही एकावर ध्यान करतात, काही दुसऱ्यावर; यांपैकी सर्वोत्तम कोण आहे ते आम्हाला सांग, कारण तोच आमचा होईल.&#x27; उत्तर (4.6) प्रश्नच विरघळवते: &#x27;ही खरोखर परम, अमर, अशरीरी ब्रह्माची केवळ प्रमुख रूपे आहेत. ब्रह्मच खरोखर हे सर्व आहे. ही, जी त्याची केवळ प्रमुख रूपे आहेत, त्यांवर मनुष्याने ब्रह्म म्हणून ध्यान करावे, त्यांची उपासना करावी, आणि त्यांचे वेगळेपण नाकारावे. मग, त्यांच्याशी एकरूप होऊन, तो उच्च-उच्च लोकांत भटकतो, आणि शेवटी, विश्वाच्या प्रलयात, तो आत्म्यात विलीन होतो — आत्म्यात.&#x27;</p></div>
+<ul class="themes lang-en"><li>The way out is asked: &#x27;There is none other refuge for us — how does the elemental soul attain to conjunction with the Soul?&#x27; (4.1)</li><li>Bondage in similes: the cripple, the prisoner, the drunkard, the man bitten by a great serpent, the actor changing his dress every moment (4.2)</li><li>The counteracting way: true knowledge through the Veda and the performance of one&#x27;s own duty; all else is as the branch of a bush (4.3)</li><li>The ladder of tapas: from ascetic observance purity, from purity intelligence, from intelligence meditation, by meditation the Soul (4.3)</li><li>The triad: knowledge, asceticism, meditation — &#x27;this is the door to Brahman&#x27;, &#x27;Om is the greatness of Brahman&#x27; (4.4)</li><li>Agni, Vāyu, the Sun, Time, Food, Brahmā, Rudra, Viṣṇu: but the principal forms of the supreme, unembodied Brahman (4.5–4.6)</li></ul><ul class="themes lang-mr"><li>सुटकेचा मार्ग विचारला जातो: &#x27;आम्हाला दुसरा आश्रय नाही — भूतात्मा आत्म्याशी संयोग कसा मिळवतो?&#x27; (4.1)</li><li>उपमांमधील बंधन: पांगळा, कैदी, मद्यपी, मोठ्या सर्पाने दंशित मनुष्य, प्रत्येक क्षणी वेश बदलणारा नट (4.2)</li><li>प्रतिकाराचा मार्ग: वेदाद्वारे खरे ज्ञान व स्वतःच्या कर्तव्याचे पालन; बाकी सर्व झुडुपाच्या फांदीप्रमाणे (4.3)</li><li>तपाची शिडी: तपश्चर्येने शुद्धी, शुद्धीने बुद्धी, बुद्धीने ध्यान, ध्यानाने आत्मा (4.3)</li><li>त्रिक: ज्ञान, तप, ध्यान — &#x27;हे ब्रह्माचे दार आहे&#x27;, &#x27;ॐ हे ब्रह्माचे महत्त्व आहे&#x27; (4.4)</li><li>अग्नी, वायू, सूर्य, काळ, अन्न, ब्रह्मा, रुद्र, विष्णू: परम, अशरीरी ब्रह्माची केवळ प्रमुख रूपे (4.5–4.6)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="22"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">khaṇḍa</span><span class="bl-mr lang-mr">खण्ड</span> <input name="k" type="number" min="1" max="22" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2>Khaṇḍas</h2>
+
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 4.1</span><span class="bl-mr lang-mr">खण्ड 4.1</span></span>
+  <span><span class="deva verse-first">ते ह खल्वथोर्ध्वरेतसोऽतिविस्मिता अतिसमेत्योचुर्भगवन्नमस्ते त्वं नः शाधि त्वमस्माकं गतिरन्या न विद्यत इत्यस्य कोऽतिथिर्भूतात्मनो येनेदं हित्वामन्येव सायुज्यमुपैति तान्होवाच ॥</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 4.2</span><span class="bl-mr lang-mr">खण्ड 4.2</span></span>
+  <span><span class="deva verse-first">अथान्यत्राप्युक्तं महानदीषूर्मय इव निवर्तकमस्य यत्पुराकृतं समुद्रवेलेव दुर्निवार्यमस्य मृत्योरागमनं सदसत्फलमयैर्हि पाशैः पशुरिव बद्धं बन्धनस्थस्येवास्वातन्त्र्यं यमविषयस्थस्यैव बहुभयावस्थं मदिरोन्मत्त इवामोदममदिरोन्मत्तं पाप्मना गृहीत इव भ्राम्यमाणं महोरगदष्ट इव विपदृष्टं महान्धकार इव रागान्धमिन्द्रजालमिव मायामयं स्वप्नमिव मिथ्यादर्शनं कदलीगर्भ इवासारं नट इव क्षणवेषं चित्रभित्तिरिव मिथ्यामनोरममित्यथोक्तम् । शब्दस्पर्शादयो येऽर्था अनर्था इव ते स्थिताः । येष्वासक्तस्तु भूतात्मा न स्मरेच्च परं पदम् ॥</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 4.3</span><span class="bl-mr lang-mr">खण्ड 4.3</span></span>
+  <span><span class="deva verse-first">अयं वा व खल्वस्य प्रतिविधिर्भूतात्मनो यद्येव विद्याधिगमस्य धर्मस्यानुचरणं स्वाश्रमेष्वानुक्रमणं स्वधर्म एव सर्वं धत्ते स्तम्भशाखेवेतराण्यनेनोर्ध्वभाग्भवत्यन्यथधः पतत्येष स्वधर्माभिभूतो यो वेदेषु न स्वधर्मातिक्रमेणाश्रमी भवत्याश्रमेष्वेवावस्थितस्तपस्वी चेत्युच्यत एतदप्युक्तं नातपस्कस्यात्मध्यानेऽधिगमः कर्मशुद्धिर्वेत्येवं ह्याह । तपसा प्राप्यते सत्त्वं सत्त्वात्सम्प्राप्यते मनः । मनसा प्राप्यते त्वात्मा ह्यात्मापत्त्या निवर्तत इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 4.4</span><span class="bl-mr lang-mr">खण्ड 4.4</span></span>
+  <span><span class="deva verse-first">अस्ति ब्रह्मेति ब्रह्मविद्याविद् ब्रवीत् । ब्रह्मद्वारम् इदम् इत्य् एवैतद् आह यस् तपसाऽपहतपाप्मा । ओं ब्रह्मणो महिमेत्य् एवैतद् आह यः सुयुक्तोऽजस्रं चिन्तयति । तस्माद् विद्यया तपसा चिन्तया चोपलभ्यते ब्रह्म । स ब्रह्मणः पर एता भवति । अधिदैवत्वं देवेभ्यश् च इत्य् अक्षय्यम् अपरिमितम् अनामयं सुखम् अश्नुते य एवंविद्वान् अनेन त्रिकेण ब्रह्मोपासते । अथ येः परिपूर्णोऽभिभूतोऽयं रथितश् च तैर् एव मुक्त आत्मन्य् एव सायोज्यम् उपैति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 4.5</span><span class="bl-mr lang-mr">खण्ड 4.5</span></span>
+  <span><span class="deva verse-first">ते होचुर् भगवन्न् अभिवाद्यसीत्य् अभिवाद्यसीति । निहितम् अस्माभिर् एतद् यथावद् उक्तं मनसीति । अथोत्तरं प्रश्नम् अनुब्रूहीति । अग्निर् वायुर् आदित्यः कालो यः प्राणोऽन्नं ब्रह्मा रुद्रो विष्णुर् इत्य् एकेऽन्यम् अभिध्यायन्त्य् एकेऽन्यं श्रेयः कतमो यः सोऽस्माकं ब्रूहीति । तान् होवाचेति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 4.6</span><span class="bl-mr lang-mr">खण्ड 4.6</span></span>
+  <span><span class="deva verse-first">ब्रह्मणो वाव एता अग्र्यास् तनवः परस्यामृतस्याशरीरस्य । तस्यैव लोके प्रतिमोदतीह यो यस्यानुषक्त इत्य् एवं ह्य् आह । ब्रह्म खल्व् इदं वाव सर्वम् । या वाऽस्य अग्र्यास् तनवस् ता अभिध्यायेद् अर्चयेन् निन्दूयाच् चातस् ताभिः सहैवोपर्य् उपरि लोकेषु चरत्य् अथ कृत्स्नक्षये एकत्वम् एति पुरुषस्य पुरुषस्य ॥</span></span>
+</a>
+<div class="pagenav"><a href="../prapathaka-03/index.html"><div class="lbl">&larr; Previous prapāṭhaka</div><div>Prapāṭhaka 3 — The Two Selves and the Guṇas: The Elemental Soul and the Lord Within</div></a><a class="next" href="../prapathaka-05/index.html"><div class="lbl">Next prapāṭhaka &rarr;</div><div>Prapāṭhaka 5 — The Hymn of Praise and the Dark Beginning: Kautsāyani&#x27;s Stuti and the Emanation of the Guṇas</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Maitrāyaṇīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">मैत्रायणीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'maitrayaniya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

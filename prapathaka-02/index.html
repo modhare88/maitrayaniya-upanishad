@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prapāṭhaka 2 — The Self in the Body: Maitri&#x27;s Teaching, the Cart, and the Five Breaths — Maitrāyaṇīya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Maitrāyaṇīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Maitrāyaṇīya</span><span class="bl-mr lang-mr">मैत्रायणीय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Prapāṭhaka 2 — The Self in the Body: Maitri&#x27;s Teaching, the Cart, and the Five Breaths</span><span class="bl-mr lang-mr">प्रपाठक 2 — देहातील आत्मा: मैत्रीचा उपदेश, रथ आणि पंचप्राण</span></span>
+</div>
+<h1><span class="bl-en lang-en">Prapāṭhaka 2 — The Self in the Body: Maitri&#x27;s Teaching, the Cart, and the Five Breaths</span><span class="bl-mr lang-mr">प्रपाठक 2 — देहातील आत्मा: मैत्रीचा उपदेश, रथ आणि पंचप्राण</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयः प्रपाठकः — देहस्थ आत्मा</div>
+<p class="meta">Śākāyanya teaches what Maitri taught: the Self known in waking, dream and sound sleep; and, inside the teaching, the Vālakhilyas ask Prajāpati Kratu who moves this cart-like body, and hear of the indwelling Spirit and the five breaths · Khaṇḍas 2.1–2.7 &middot; 7 khaṇḍas</p>
+<div class="lang-en"><div class="trans-label">English</div><p>Śākāyanya, well pleased, begins the teaching (2.1) — and at once names his source: what follows is what the adorable Maitri taught. The Self is first characterised through the states of sleep (2.2): that which, without ceasing the breathing, mounts up to the subtle body in sleep, wandering and yet wandering not, and dispels the darkness of illusion; and again, that which, perfectly calm in sound sleep, having risen above both bodies, attains to the supreme Light and appears in its own proper nature — &#x27;that is the soul; this is the immortal and the unfearing, this is Brahman.&#x27;</p><p>Inside this teaching stands a second, older dialogue (2.3–2.7). The Vālakhilya sages — pure from all sin, surpassing in might, with all their passions under subjection — put to Prajāpati Kratu the question on which the whole doctrine turns: &#x27;This body is without intelligence, like a cart; to what being, imperceptible to the senses, belongs that power by which it is yet made to appear intelligent, and who is the mover thereof?&#x27; Kratu&#x27;s answer builds the text&#x27;s central picture. The Self described in the Śruti — stainless, purifying, undeveloped, tranquil, unbreathing, unthinking, undying, self-dependent — abides in his own greatness; by him the body is made to appear intelligent, and he is its mover (2.4). And the manner of it (2.5): the subtle, incomprehensible one named the Spirit dwells in part in the body, without volition — as one in sleep awakes without his volition — and that part of the Self is pure thought, the conscious embodied being, proved by volition, ascertainment and appropriation, the true Prajāpati, the Universal One.</p><p>Prajāpati himself, before creation, existed alone and joyed not; he meditated and created many creatures, but they were as stones, mindless and lifeless; so he made himself as air and entered within, and, unable as one, divided himself fivefold — prāṇa, apāna, samāna, udāna, vyāna — the five breaths by which the body lives (2.6). The khaṇḍa that closes the prapāṭhaka (2.7) then describes the Self itself: unassailed by the bright or dark fruits of action it wanders in the several bodies, unrecognised for its non-manifestation and minuteness, in reality abiding nowhere and itself not an agent — yet, having veiled itself in the web of the three guṇas, it stands as the enjoyer. Cowell&#x27;s 2.6 and 2.7 join what the vulgate counts as 2.6–2.9 and 2.10–2.11; the pages carry notes.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शाकायन्य, संतुष्ट होऊन, शिक्षणाला सुरुवात करतो (2.1) — आणि लगेच आपला स्रोत सांगतो: पुढे येते ते पूजनीय मैत्रीने शिकवलेले आहे. आत्म्याचे वर्णन प्रथम झोपेच्या अवस्थांतून केले जाते (2.2): जो, श्वास न थांबवता, झोपेत सूक्ष्म देहाकडे चढतो, भटकूनही न भटकणारा, आणि मोहाचा अंधार दूर करतो; आणि पुन्हा, जो गाढ झोपेत पूर्णपणे शांत, दोन्ही देहांच्या वर उठून, परम प्रकाशाला पोहोचतो आणि आपल्या खऱ्या स्वरूपात प्रकटतो — &#x27;तोच आत्मा; हेच अमृत व निर्भय, हेच ब्रह्म.&#x27;</p><p>या शिक्षणाच्या आत दुसरा, जुना संवाद उभा आहे (2.3–2.7). वालखिल्य ऋषी — सर्व पापांपासून शुद्ध, पराक्रमात श्रेष्ठ, सर्व विकार जिंकलेले — प्रजापती क्रतूला तो प्रश्न विचारतात ज्यावर संपूर्ण सिद्धान्त फिरतो: &#x27;हा देह गाडीप्रमाणे बुद्धिहीन आहे; इंद्रियांना अगोचर अशा कोणत्या सत्तेची ती शक्ती आहे जिच्यामुळे तो तरीही बुद्धिमान भासतो, आणि त्याचा चालक कोण आहे?&#x27; क्रतूचे उत्तर ग्रंथाचे केंद्रीय चित्र उभे करते. श्रुतीत वर्णन केलेला आत्मा — निष्कलंक, पावन करणारा, अव्यक्त, शांत, श्वासरहित, मनरहित, अमर, स्वतंत्र — आपल्या स्वतःच्या महानतेत राहतो; त्याच्यामुळेच देह बुद्धिमान भासतो, आणि तोच त्याचा चालक आहे (2.4). आणि त्याची पद्धत (2.5): आत्मा नावाचा सूक्ष्म, अगम्य असा एक अंश इच्छेविना देहात राहतो — जसा झोपलेला इच्छेविना जागा होतो — आणि आत्म्याचा तो अंश म्हणजे शुद्ध चैतन्य, जाणता देहधारी, संकल्प, निश्चय व अभिमान यांनी सिद्ध होणारा, खरा प्रजापती, विश्वरूप.</p><p>प्रजापती स्वतः सृष्टीपूर्वी एकटाच होता आणि त्याला आनंद नव्हता; त्याने ध्यान केले आणि अनेक प्राणी निर्माण केले, पण ते दगडांसारखे होते, मनरहित व निर्जीव; म्हणून त्याने स्वतःला वायूप्रमाणे बनवले आणि आत प्रवेश केला, आणि, एकटा असमर्थ म्हणून, स्वतःला पाच प्रकारे विभागले — प्राण, अपान, समान, उदान, व्यान — ज्या पाच प्राणांनी देह जगतो (2.6). प्रपाठक बंद करणारा खंड (2.7) मग आत्म्याचेच वर्णन करतो: सत्कर्मांच्या व दुष्कर्मांच्या फळांनी अस्पर्शित तो विविध देहांत भटकतो, अव्यक्ततेमुळे व सूक्ष्मतेमुळे न ओळखला जाणारा, प्रत्यक्षात कुठेही न राहणारा आणि स्वतः कर्ता नसलेला — तरीही, त्रिगुणांच्या जाळ्यात स्वतःला झाकून, तो भोक्ता म्हणून उभा राहतो. कॉवेलचे 2.6 व 2.7 वल्गेटच्या 2.6–2.9 व 2.10–2.11 यांना जोडतात; पानांवर टीपा आहेत.</p></div>
+<ul class="themes lang-en"><li>Śākāyanya names his source: the teaching is Maitri&#x27;s, and the king already &#x27;knows the Self&#x27; (2.1)</li><li>The Self in sleep and in sound sleep: &#x27;this is the immortal and the unfearing, this is Brahman&#x27; (2.2)</li><li>The Vālakhilyas ask Kratu: this body is like a cart, without intelligence — who makes it appear intelligent, and who moves it? (2.3)</li><li>The stainless Self abides in his own greatness; his part, the conscious Spirit, dwells in the body and moves it (2.4–2.5)</li><li>Prajāpati, alone and joyless, enters his creatures as wind and divides himself into the five breaths (2.6)</li><li>Veiled by the web of the three guṇas, the Self stands as the enjoyer, though in reality it is no agent (2.7)</li></ul><ul class="themes lang-mr"><li>शाकायन्य आपला स्रोत सांगतो: हे शिक्षण मैत्रीचे आहे, आणि राजा आधीच &#x27;आत्म्याला जाणतो&#x27; (2.1)</li><li>झोपेत व गाढ झोपेत आत्मा: &#x27;हेच अमृत व निर्भय, हेच ब्रह्म&#x27; (2.2)</li><li>वालखिल्य क्रतूला विचारतात: हा देह गाडीप्रमाणे बुद्धिहीन आहे — त्याला बुद्धिमान कोण भासवतो, आणि कोण चालवतो? (2.3)</li><li>निष्कलंक आत्मा आपल्या महानतेत राहतो; त्याचा अंश, जाणता आत्मा, देहात राहतो आणि त्याला चालवतो (2.4–2.5)</li><li>प्रजापती, एकटा व आनंदहीन, आपल्या प्राण्यांत वायू म्हणून प्रवेश करतो आणि स्वतःला पाच प्राणांत विभागतो (2.6)</li><li>त्रिगुणांच्या जाळ्याने झाकलेला आत्मा भोक्ता म्हणून उभा राहतो, प्रत्यक्षात तो कर्ता नसतानाही (2.7)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="11"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">khaṇḍa</span><span class="bl-mr lang-mr">खण्ड</span> <input name="k" type="number" min="1" max="11" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2>Khaṇḍas</h2>
+
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.1</span><span class="bl-mr lang-mr">खण्ड 2.1</span></span>
+  <span><span class="deva verse-first">अथ भगवाञ्छाकायन्यः सुप्रीतोऽब्रवीद्राजानं महाराज बृहद्रथेक्ष्वाकुवंशध्वजशीर्षात्मजः कृतकृत्यस्त्वं मरुन्नाम्नो विश्रुतोऽसीत्ययं वा व खल्वात्मा ते कतमो भगवान्वर्ण्य इति तं होवाच इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.2</span><span class="bl-mr lang-mr">खण्ड 2.2</span></span>
+  <span><span class="deva verse-first">य एषो बाह्यावष्टम्भनेनोर्ध्वमुत्क्रान्तो व्यथमानोऽव्यथमानस्तमः प्रणुदत्येष आत्मेत्याह भगवानथ य एष सम्प्रसादोऽस्माञ्छरीरात्समुत्थाय परं ज्योतिरुपसम्पद्य स्वेन रूपेणाभिनिष्पद्यत एष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्मेति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.3</span><span class="bl-mr lang-mr">खण्ड 2.3</span></span>
+  <span><span class="deva verse-first">अथ खल्वियं ब्रह्मविद्या सर्वोपनिषद्विद्या वा राजन्नस्माकं भगवता मैत्रेयेण व्याख्याताहं ते कथयिष्यामीत्यथापहतपाप्मानस्तिग्मतेजस ऊर्ध्वरेतसो वालखिल्या इति श्रुयन्तेऽथैते प्रजापतिमब्रुवन्भगवञ्शकटमिवाचेतनमिदं शरीरं कस्यैष खल्वीदृशो महिमातीन्द्रियभूतस्य येनैतद्विधमिदं चेतनवत्प्रतिष्ठापितं प्रचोदयितास्य को भगवन्नेतदस्माकं ब्रूहीति तान्होवाच ॥</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.4</span><span class="bl-mr lang-mr">खण्ड 2.4</span></span>
+  <span><span class="deva verse-first">यो ह खलु वाचोपरिस्थः श्रूयते स एव वा एष शुद्धः पूतः शून्यः शान्तो प्राणोऽनीशत्माऽनन्तोऽक्षय्यः स्थिरः शाश्वतोऽजः स्वतन्त्रः स्वे महिम्नि तिष्ठत्यनेनेदं शरीरं चेतनवत्प्रतिष्ठापितं प्रचोदयिता चैषोऽस्येति ते होचुर्भगवन्कथमनेनेदृशेनानिच्छेनैतद्विधमिदं चेतनवत्प्रतिष्ठापितं प्रचोदयिता चैषोऽस्येति कथमिति तान्होवाच ॥</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.5</span><span class="bl-mr lang-mr">खण्ड 2.5</span></span>
+  <span><span class="deva verse-first">स वा एष सूक्ष्मोऽग्राह्योऽदृश्यः पुरुषसंज्ञको बुद्धिपूर्वमिहैवावर्ततेंऽशेन सुषुप्तस्यैव बुद्धिपूर्वं निबोधयत्यथ योह खलु वावाइतस्यांशोऽयं यश्चेतनमात्रः प्रतिपूरुषं क्षेत्रज्ञः सङ्कल्पाध्यवसायाभिमानलिङ्गः प्रजापतिर्विश्वक्षस्तेन चेतनेनेदं शरीरं चेतनवत्प्रतिष्ठापितं प्रचोदयिता चैषोऽस्येति ते होचुर्भगवन्नीदृशस्य कथमंशेन वर्तनमिति तान्होवाच ॥</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.6</span><span class="bl-mr lang-mr">खण्ड 2.6</span></span>
+  <span><span class="deva verse-first">प्रजापतिर्वा एषोऽग्रेऽतिष्ठत्स नारमतैकः स आत्मनमभिध्यायद्बव्हीः प्रजा असृजत्त अस्यैवात्मप्रबुद्धा अप्राणा स्थाणुरिव तिष्ठमाना अपश्यत्स नारमत सोऽमन्यतैतासं प्रतिबोधनायाभ्यन्तरं प्राविशानीत्यथ स वायुमिवात्मानं कृत्वाभ्यन्तरं प्राविशत्स एको नाविशत्स पञ्चधात्मानं प्रविभज्योच्यते यः प्राणोऽपानः समान उदानो व्यान इति । 6 । अथ योऽयमूर्ध्वमुत्क्रामतीत्येष वाव स प्राणोऽथ योयमावञ्चं संक्रामत्वेष वाव सोऽपानोऽथ योयं स्थविष्ठमन्नधातुमपाने स्थापयत्यणिष्ठं चाङ्गेऽङ्गे समं नयत्येष वाव स समानोऽथ योऽयं पीताशितमुद्गिरति निगिरतीति चैष वाव स उदानोऽथ येनैताः शिरा अनुव्याप्ता एष वाव स व्यानः । 7 । अथोपांशुरन्तर्याम्यमिभवत्यन्तर्याममुपांशुमेतयोरन्तराले चौष्ण्यं मासवदौष्ण्यं स पुरुषोऽथ यः पुरुषः सोऽग्निर्वैश्वानरोऽप्यन्यत्राप्युक्तमयमग्निर्वैश्वानरो योऽयमनन्तः पुरुषो येनेदमन्नं पच्यते यदिदमद्यते तस्यैष घोषो भवति यदेतत्कर्णावपिधाय शृणोति स यदोत्क्रमिष्यन्भवति नैनं घोषं शृणोति । 8 । स वा एष पञ्चधात्मानं प्रविभज्य निहितो गुहायां मनोमयः प्राणशरीरो बहुरूपः सत्यसं कल्प आत्मेति स वा एषोऽस्य हृदन्तरे तिष्ठन्नकृतार्थोऽमन्यतार्थानसानि तत्स्वानीमानि भित्त्वोदितः पञ्चभी रश्मिभिर्विषयानत्तीति बुद्धीन्द्रियाणि यानीमान्येतान्यस्य रश्मयः कर्मेन्द्रियाण्यस्य हया रथः शरीरं मनो नियन्ता प्रकृतिमयोस्य प्रतोदनेन खल्वीरितं परिभ्रमतीदं शरीरं चक्रमिव मृते च नेदं शरीरं चेतनवत्प्रतिष्ठापितं प्रचोदयिता चैषोऽस्येति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 2.7</span><span class="bl-mr lang-mr">खण्ड 2.7</span></span>
+  <span><span class="deva verse-first">स वा एष आत्मेत्यदो वशं नीत इव सितासितैः कर्मफलैरभिभूयमान इव प्रतिशरीरेषु चरत्यव्यक्तत्वात्सूक्ष्मत्वाददृश्यत्वादग्राह्यत्वान्निर्ममत्वा च्चानवस्थोऽकर्ता कर्तेवावस्थितः । 10 । स वा एष शुद्धः स्थिरोऽचलश्चालेपोऽव्यग्रो निःस्पृहः प्रेक्षकवदवस्थितः स्वस्य चरितभुग्गुणमयेन पटेनात्मानमन्तर्धीयावस्थित इत्यवस्थित इति ॥</span></span>
+</a>
+<div class="pagenav"><a href="../prapathaka-01/index.html"><div class="lbl">&larr; Previous prapāṭhaka</div><div>Prapāṭhaka 1 — Bṛhadratha&#x27;s Renunciation: The King, the Thousand Days, and the Song against Desire</div></a><a class="next" href="../prapathaka-03/index.html"><div class="lbl">Next prapāṭhaka &rarr;</div><div>Prapāṭhaka 3 — The Two Selves and the Guṇas: The Elemental Soul and the Lord Within</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Maitrāyaṇīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">मैत्रायणीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'maitrayaniya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

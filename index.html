@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maitrāyaṇīya Upaniṣad — Khaṇḍa by Khaṇḍa</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+.ovibar{height:6px;border-radius:3px;background:var(--accent-soft);margin:.5rem 0 .2rem;overflow:hidden}.ovibar i{display:block;height:100%;background:var(--accent);opacity:.75}/*BAR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> Maitrāyaṇīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<h1>मैत्रायण्युपनिषद्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Maitrāyaṇīya Upaniṣad — Khaṇḍa by Khaṇḍa</span><span class="bl-mr lang-mr">मैत्रायणीय उपनिषद — खण्डानुसार</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Maitrāyaṇīya — the Maitri — the Kṛṣṇa Yajurveda&#x27;s long, late and most meditative Upaniṣad, is presented here complete: all 73 khaṇḍas in seven prapāṭhakas, in Cowell&#x27;s division. It opens with a rubric that makes all the former works a sacrifice to Brahman, and with a king who has finished with the world: Bṛhadratha, having set his son on the throne, keeps a thousand days of penance in the forest and will take from the sage Śākāyanya no boon but knowledge of the Self — and Śākāyanya teaches him what Maitri taught, the Self that is immortal and unfearing, known in waking, dream and sound sleep. Inside that teaching stands an older dialogue, of the Vālakhilya sages and Prajāpati Kratu, which draws out the doctrine of the two selves — the elemental soul, bewildered by the guṇas and wandering through births like iron hammered in the fire, and the stainless inner Self it cannot see, dwelling within itself — and the way out of bondage: knowledge, one&#x27;s own duty, and tapas rising through purity and intelligence to meditation. A hymn that names the Self as every god and as All, and a cosmogony in which darkness is stirred into activity and activity into goodness, lead into the two supplementary prapāṭhakas, longer than all the rest together: Om and the Gāyatrī expounded, food and the eater of food, time whose form is the year, the sixfold yoga — prāṇāyāma, pratyāhāra, dhyāna, dhāraṇā, tarka, samādhi — the sun meditated in its six directions, and the impediments that net the mind. The commentary throughout is Rāmatīrtha&#x27;s Dīpikā; no bhāṣya of Śaṅkara exists on this text.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मैत्रायणीय — मैत्री — कृष्ण यजुर्वेदाचे लांब, उत्तरकालीन व सर्वांत ध्यानमग्न उपनिषद, येथे संपूर्ण सादर केले आहे: सात प्रपाठकांत सर्व 73 खंड, कॉवेलच्या विभागणीत. त्याची सुरुवात सर्व पूर्वकर्मांना ब्रह्मासाठीचा यज्ञ बनवणाऱ्या नियमाने होते, आणि जगाशी संबंध संपलेल्या राजाने: बृहद्रथ, आपल्या पुत्राला सिंहासनावर बसवून, वनात हजार दिवस तप करतो आणि ऋषी शाकायन्याकडून आत्मज्ञानाशिवाय दुसरे कोणतेही वरदान घेणार नाही — आणि शाकायन्य त्याला मैत्रीने शिकवलेले शिकवतो, जागृती, स्वप्न व गाढ झोपेत जाणला जाणारा आत्मा, अमृत व निर्भय. त्या शिक्षणाच्या आत जुना संवाद उभा आहे, वालखिल्य ऋषींचा व प्रजापती क्रतूचा, जो दोन आत्म्यांचा सिद्धान्त बाहेर काढतो — गुणांनी भ्रमित झालेला व अग्नीत घडवलेल्या लोखंडाप्रमाणे जन्मांतून भटकणारा भूतात्मा, आणि तो पाहू न शकणारा, आपल्यातच राहणारा निष्कलंक अंतरात्मा — आणि बंधनातून सुटकेचा मार्ग: ज्ञान, स्वधर्म, आणि शुद्धी व बुद्धीतून ध्यानाकडे चढणारे तप. आत्म्याला प्रत्येक देव म्हणून व सर्व म्हणून नाव देणारे स्तोत्र, आणि तम रजाकडे व रज सत्त्वाकडे प्रवृत्त होणारी सृष्टी-उत्पत्ती, दोन पूरक प्रपाठकांकडे नेतात, जे उर्वरित सर्वांपेक्षा एकत्र लांब आहेत: ॐ व गायत्री यांचे विवेचन, अन्न व अन्नाचा भोक्ता, काळ ज्याचे रूप वर्ष आहे, षडंग योग — प्राणायाम, प्रत्याहार, ध्यान, धारणा, तर्क, समाधी — सहा दिशांत केलेले सूर्याचे ध्यान, आणि मनाला जाळ्यात अडकवणारे अडथळे. संपूर्ण टीका रामतीर्थाची दीपिका आहे; या ग्रंथावर शंकराचार्यांचे भाष्य नाही.</p></div>
+<div class="verse-block">
+  <div class="trans-label">Śānti-mantra · शान्तिमन्त्रः</div>
+  <div class="deva verse-deva" style="font-size:1.25rem;line-height:2">ओं आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रम् अथो बलम् इन्द्रियाणि च ।<br>सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोत् ।<br>अनिराकरणम् अस्त्व् अनिराकरणं मे ऽस्तु ।<br>तदात्मनि निरते य उपनिषत्सु धर्मास् ते मयि सन्तु ते मयि सन्तु ॥<br>ओं शान्तिः शान्तिः शान्तिः ॥</div>
+  <div class="verse-iast">oṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ śrotram atho balam indriyāṇi ca |<br>sarvāṇi sarvaṃ brahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma nirākarot |<br>anirākaraṇam astv anirākaraṇaṃ me 'stu |<br>tadātmani nirate ya upaniṣatsu dharmās te mayi santu te mayi santu ||<br>oṃ śāntiḥ śāntiḥ śāntiḥ ||</div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Om. May my limbs be nourished and grow strong — speech, breath, sight, hearing, and strength, and all my senses. Everything is Brahman as taught in the Upaniṣads. May I never deny Brahman; may Brahman never deny me. May there be no denial; may there be no denial of me. May the truths taught in the Upaniṣads be in me, who am devoted to the Self; may they be in me. Om. Peace, peace, peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ॐ. माझी अंगे पुष्ट होवोत — वाणी, प्राण, दृष्टी, श्रवण आणि बळ, आणि माझी सर्व इंद्रिये. सर्व काही उपनिषदांत शिकविलेले ब्रह्म आहे. मी कधीही ब्रह्माचा नकार करू नये; ब्रह्म कधीही माझा नकार करू नये. नकार नसावा; माझा नकार नसावा. आत्म्यामध्ये निरत असलेल्या माझ्यामध्ये उपनिषदांत शिकविलेले धर्म असोत; ते माझ्यामध्ये असोत. ॐ. शांती, शांती, शांती.</p></div></div>
+</div>
+<a class="about-card" href="overview.html">
+  <h3><span class="bl-en lang-en">About this Upaniṣad →</span><span class="bl-mr lang-mr">या उपनिषदाविषयी →</span></h3>
+  <p style="margin:0"><span class="lang-en">The whole text at a glance: where the Maitri sits in the Kṛṣṇa Yajurveda and the Maitrāyaṇīya śākhā, its teachers — Maitri behind the teaching, Śākāyanya and King Bṛhadratha, and the Vālakhilyas before Prajāpati Kratu — its frame story and its doctrine of the two selves, the two supplementary prapāṭhakas, the three numberings in which its khaṇḍas are counted, the sources of this edition, and its one classical commentary, Rāmatīrtha&#x27;s Dīpikā (there is no bhāṣya of Śaṅkara on this Upaniṣad).</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण ग्रंथ एका दृष्टिक्षेपात: मैत्री कृष्ण यजुर्वेदात व मैत्रायणीय शाखेत कुठे बसते, तिचे आचार्य — शिक्षणामागील मैत्री, शाकायन्य व राजा बृहद्रथ, आणि प्रजापती क्रतूपुढील वालखिल्य — तिची कथानक-चौकट व दोन आत्म्यांचा सिद्धान्त, दोन पूरक प्रपाठक, तिचे खंड ज्या तीन क्रमांकनांत मोजले जातात ती, या आवृत्तीचे स्रोत, आणि तिची एकमेव शास्त्रीय टीका, रामतीर्थाची दीपिका (या उपनिषदावर शंकराचार्यांचे भाष्य नाही).</span></p>
+</a>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul><li><span class="bl-en lang-en">7 sections and 73 pages, one for each khaṇḍa. The longest section is Prapāṭhaka 6 (38 pages).</span><span class="bl-mr lang-mr">7 विभाग आणि 73 पाने. सर्वांत मोठा विभाग: प्रपाठक 6 (38 पाने).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul><li><a href="overview.html"><span class="bl-en lang-en">Overview</span><span class="bl-mr lang-mr">विहंगावलोकन</span></a>: <span class="bl-en lang-en">the text, its place in the Veda, its commentaries and how to read this library.</span><span class="bl-mr lang-mr">ग्रंथ, वेदातील त्याचे स्थान, भाष्ये आणि हे ग्रंथालय कसे वाचावे.</span></li><li><a href="prapathaka-01/index.html"><span class="bl-en lang-en">First section</span><span class="bl-mr lang-mr">पहिला विभाग</span></a>: <span class="bl-en lang-en">Prapāṭhaka 1 — Bṛhadratha&#x27;s Renunciation: The King, the Thousand Days, and the Song against Desire</span><span class="bl-mr lang-mr">प्रपाठक 1 — बृहद्रथाचा वैराग्य: राजा, हजार दिवस आणि विषयांविरुद्धचे गीत</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">The seven prapāṭhakas</span><span class="bl-mr lang-mr">सात प्रपाठक</span></h2>
+
+<a class="ch-card" href="prapathaka-01/index.html">
+  <h3><span class="bl-en lang-en">Prapāṭhaka 1 — Bṛhadratha&#x27;s Renunciation: The King, the Thousand Days, and the Song against Desire</span><span class="bl-mr lang-mr">प्रपाठक 1 — बृहद्रथाचा वैराग्य: राजा, हजार दिवस आणि विषयांविरुद्धचे गीत</span></h3>
+  <div class="deva">प्रथमः प्रपाठकः — बृहद्रथस्य वैराग्यम्</div>
+  <p class="meta">A rubric makes all the former works a sacrifice to Brahman, completed by meditation on the Self; then the story: King Bṛhadratha gives his kingdom to his son, keeps a thousand days of penance, and will take from Śākāyanya no boon but knowledge of the Self · Khaṇḍas 1.1–1.4 &middot; 4 khaṇḍas</p>
+  <div class="ovibar" title="4 pages"><i style="width:11%"></i></div>
+  <p><span class="lang-en">A rubric first declares the whole of the former ritual a sacrifice to Brahman, completed by meditation on the Self. Then the frame story: King Bṛhadratha, who has given his kingdom to his son and spent a thousand days in penance in the forest, will accept from Śākāyanya no boon but knowledge of the Self — and his song states why: the body, the emperors and the oceans alike perish, and in such a world the enjoyments of desire are worthless.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>आधी एक नियम संपूर्ण पूर्व-विधीला ब्रह्मासाठीचा यज्ञ घोषित करतो, आत्म्यावरील ध्यानाने पूर्ण होणारा. मग कथानकाची चौकट: राजा बृहद्रथ, ज्याने आपले राज्य पुत्राला दिले आणि वनात हजार दिवस तप केले, शाकायन्याकडून आत्मज्ञानाशिवाय दुसरे कोणतेही वरदान घेणार नाही — आणि त्याचे गीत कारण सांगते: देह, सम्राट आणि महासागर सर्वच नाश पावतात, आणि अशा जगात इच्छांचे उपभोग निरर्थक आहेत.</span></p>
+</a>
+<a class="ch-card" href="prapathaka-02/index.html">
+  <h3><span class="bl-en lang-en">Prapāṭhaka 2 — The Self in the Body: Maitri&#x27;s Teaching, the Cart, and the Five Breaths</span><span class="bl-mr lang-mr">प्रपाठक 2 — देहातील आत्मा: मैत्रीचा उपदेश, रथ आणि पंचप्राण</span></h3>
+  <div class="deva">द्वितीयः प्रपाठकः — देहस्थ आत्मा</div>
+  <p class="meta">Śākāyanya teaches what Maitri taught: the Self known in waking, dream and sound sleep; and, inside the teaching, the Vālakhilyas ask Prajāpati Kratu who moves this cart-like body, and hear of the indwelling Spirit and the five breaths · Khaṇḍas 2.1–2.7 &middot; 7 khaṇḍas</p>
+  <div class="ovibar" title="7 pages"><i style="width:18%"></i></div>
+  <p><span class="lang-en">Śākāyanya teaches what Maitri taught: the Self known through the states of sleep, immortal and unfearing. Within the teaching, the Vālakhilyas&#x27; question to Kratu — who moves this cart-like, insentient body? — draws out the doctrine of the indwelling Spirit, present in part in every body, and of the five breaths into which Prajāpati divided himself; and the prapāṭhaka ends with the paradox of the Self that is no agent, yet, veiled by the guṇas, stands as the enjoyer.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>शाकायन्य मैत्रीने शिकवलेले शिकवतो: झोपेच्या अवस्थांतून जाणला जाणारा आत्मा, अमृत व निर्भय. त्या शिक्षणात, वालखिल्यांचा क्रतूला प्रश्न — हा गाडीसारखा, बुद्धिहीन देह कोण चालवतो? — प्रत्येक देहात अंशाने राहणाऱ्या अंतर्वर्ती आत्म्याचा सिद्धान्त आणि प्रजापतीने स्वतःला विभागलेल्या पाच प्राणांचा सिद्धान्त बाहेर काढतो; आणि प्रपाठक त्या विरोधाभासाने संपतो की आत्मा कर्ता नाही, तरीही गुणांनी झाकलेला तो भोक्ता म्हणून उभा राहतो.</span></p>
+</a>
+<a class="ch-card" href="prapathaka-03/index.html">
+  <h3><span class="bl-en lang-en">Prapāṭhaka 3 — The Two Selves and the Guṇas: The Elemental Soul and the Lord Within</span><span class="bl-mr lang-mr">प्रपाठक 3 — दोन आत्मे आणि गुण: भूतात्मा आणि अंतर्यामी प्रभू</span></h3>
+  <div class="deva">तृतीयः प्रपाठकः — भूतात्मा गुणाश्च</div>
+  <p class="meta">The Vālakhilyas press the paradox of the wandering soul, and Kratu answers with the bhūtātman: the elemental soul, bewildered by the guṇas, hammered manifold like iron in the fire, while the inner Self is never overpowered · Khaṇḍas 3.1–3.5 &middot; 5 khaṇḍas</p>
+  <div class="ovibar" title="5 pages"><i style="width:13%"></i></div>
+  <p><span class="lang-en">The Vālakhilyas&#x27; objection forces the text&#x27;s central distinction: the wandering, fruit-reaping elemental soul (bhūtātman) is not the inner Self. Assailed by the guṇas it forgets the Lord dwelling within itself; hammered by them like an iron ball in the fire it becomes manifold through the tribes, the worlds and the varieties — while the Self, like the fire in the iron, is never overpowered.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>वालखिल्यांचा आक्षेप ग्रंथाचे केंद्रीय भेद करण्यास भाग पाडतो: भटकणारा, फळे भोगणारा भूतात्मा हा अंतरात्मा नाही. गुणांनी ग्रासलेला तो आपल्यातच राहणाऱ्या प्रभूला विसरतो; त्यांनी घडवलेला, अग्नीतील लोखंडाच्या गोळ्याप्रमाणे, तो वर्ण, लोक व प्रकारांतून अनेकविध होतो — तर आत्मा, लोखंडातील अग्नीप्रमाणे, कधीही पराभूत होत नाही.</span></p>
+</a>
+<a class="ch-card" href="prapathaka-04/index.html">
+  <h3><span class="bl-en lang-en">Prapāṭhaka 4 — The Means of Attainment: Knowledge, Duty, Tapas, and the Forms of Brahman</span><span class="bl-mr lang-mr">प्रपाठक 4 — प्राप्तीची साधने: ज्ञान, कर्तव्य, तप आणि ब्रह्माची रूपे</span></h3>
+  <div class="deva">चतुर्थः प्रपाठकः — मोक्षोपायः</div>
+  <p class="meta">The Vālakhilyas ask the way out of bondage, and hear it: knowledge, one&#x27;s own duty and tapas, rising through purity and intelligence to meditation — and the gods of men&#x27;s worship are but the principal forms of the one Brahman · Khaṇḍas 4.1–4.6 &middot; 6 khaṇḍas</p>
+  <div class="ovibar" title="6 pages"><i style="width:16%"></i></div>
+  <p><span class="lang-en">Asked how the elemental soul can escape its condition, Kratu first paints its bondage in a famous string of similes, then names the counteracting way: knowledge through the Veda and one&#x27;s own duty, climbed by the ladder of tapas — purity, intelligence, meditation — until Brahman is obtained by knowledge, asceticism and meditation together. And the gods men choose between are themselves only the principal forms of the one unembodied Brahman; united with them in higher and higher worlds, the soul is at last absorbed in the Self.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>भूतात्मा आपल्या अवस्थेतून कसा सुटू शकतो असे विचारल्यावर, क्रतू प्रथम त्याचे बंधन प्रसिद्ध उपमांच्या मालिकेत रंगवतो, मग प्रतिकाराचा मार्ग सांगतो: वेदाद्वारे ज्ञान व स्वतःचे कर्तव्य, तपाच्या शिडीने चढलेले — शुद्धी, बुद्धी, ध्यान — जोपर्यंत ज्ञान, तप व ध्यान यांनी एकत्र ब्रह्म मिळत नाही. आणि माणसे ज्या देवांतून निवड करतात ते स्वतः एकाच अशरीरी ब्रह्माची केवळ प्रमुख रूपे आहेत; उच्च-उच्च लोकांत त्यांच्याशी एकरूप होऊन, आत्मा शेवटी आत्म्यात विलीन होतो.</span></p>
+</a>
+<a class="ch-card" href="prapathaka-05/index.html">
+  <h3><span class="bl-en lang-en">Prapāṭhaka 5 — The Hymn of Praise and the Dark Beginning: Kautsāyani&#x27;s Stuti and the Emanation of the Guṇas</span><span class="bl-mr lang-mr">प्रपाठक 5 — स्तुतीचे स्तोत्र आणि अंधकारमय आरंभ: कौत्सायनीची स्तुती आणि गुणांचा उद्भव</span></h3>
+  <div class="deva">पञ्चमः प्रपाठकः — कौत्सायनीस्तुतिः</div>
+  <p class="meta">Two khaṇḍas only: the hymn that names the one Self as every god and as All, and the cosmogony in which darkness is stirred into activity and activity into goodness, and the conscious portion flows forth in every being · Khaṇḍas 5.1–5.2 &middot; 2 khaṇḍas</p>
+  <div class="ovibar" title="2 pages"><i style="width:5%"></i></div>
+  <p><span class="lang-en">Two khaṇḍas, and the whole book turns on them: a hymn that names the one Self as every god and as All itself, and the cosmogony of the guṇas — darkness alone in the beginning, stirred by the Supreme into activity, activity into goodness, and from goodness the flowing forth of the conscious self that is in every being — with Rudra, Brahmā and Viṣṇu standing as the portions of the three qualities.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>दोन खंड, आणि संपूर्ण ग्रंथ त्यांवर फिरतो: एकाच आत्म्याला प्रत्येक देव म्हणून व स्वतः सर्व म्हणून नाव देणारे स्तोत्र, आणि गुणांची सृष्टी-उत्पत्ती — आरंभी केवळ तम, परमाने रजाकडे प्रवृत्त केलेले, रज सत्त्वाकडे, आणि सत्त्वातून प्रत्येक प्राण्यात असलेल्या जाणत्या आत्म्याचा प्रवाह — रुद्र, ब्रह्मा व विष्णू तीन गुणांचे अंश म्हणून उभे असलेले.</span></p>
+</a>
+<a class="ch-card" href="prapathaka-06/index.html">
+  <h3><span class="bl-en lang-en">Prapāṭhaka 6 — The Long Teaching: Om, Food, Time, and the Sixfold Yoga</span><span class="bl-mr lang-mr">प्रपाठक 6 — दीर्घ उपदेश: ओंकार, अन्न, काळ आणि षडंग योग</span></h3>
+  <div class="deva">षष्ठः प्रपाठकः — शाकायन्योपदेशः</div>
+  <p class="meta">Thirty-eight khaṇḍas of supplement: the twofold Self as breath and sun, Om and the Gāyatrī expounded, food and time, the sixfold yoga and the arrow of Om — until the dialogue closes and the teaching continues as śruti · Khaṇḍas 6.1–6.38 khaṇḍas</p>
+  <div class="ovibar" title="38 pages"><i style="width:100%"></i></div>
+  <p><span class="lang-en">Thirty-eight khaṇḍas of supplement that became the most read part of the book: the twofold Self as breath and sun, Om in all its forms and the Gāyatrī expounded, food and the eater, time and the year, the sixfold yoga and the arrow of Om shot from the bow of the body — until, at 6.29–6.30, Śākāyanya bows, sends the king on the path of Brahman and gives the rule of the pure life, and the teaching continues without him, as śruti, to the cutting of the net of greed.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>पूरक भागाचे अडतीस खंड जे ग्रंथाचा सर्वाधिक वाचला जाणारा भाग बनले: श्वास व सूर्य म्हणून द्विविध आत्मा, ॐ त्याच्या सर्व रूपांत व विवेचन केलेली गायत्री, अन्न व भोक्ता, काळ व वर्ष, षडंग योग आणि देहाच्या धनुष्यातून सोडलेला ॐ चा बाण — जोपर्यंत, 6.29–6.30 वर, शाकायन्य वंदन करत नाही, राजाला ब्रह्माच्या मार्गावर पाठवत नाही आणि शुद्ध जीवनाचा नियम देत नाही, आणि शिक्षण त्याच्याशिवाय, श्रुती म्हणून, लोभाचे जाळे कापेपर्यंत पुढे चालू राहत नाही.</span></p>
+</a>
+<a class="ch-card" href="prapathaka-07/index.html">
+  <h3><span class="bl-en lang-en">Prapāṭhaka 7 — The Final Teaching: The Sun in Six Directions and the Impediments to Knowledge</span><span class="bl-mr lang-mr">प्रपाठक 7 — अंतिम उपदेश: सहा दिशांतील सूर्य आणि ज्ञानातील अडथळे</span></h3>
+  <div class="deva">सप्तमः प्रपाठकः — खिलोपदेशः</div>
+  <p class="meta">The supplement&#x27;s second half: the sun&#x27;s risings to the east, south, west, north, above and below; the Self kindled like fire in the heart; the net of infatuation; two cautionary stories; and the Veda&#x27;s essence · Khaṇḍas 7.1–7.11 khaṇḍas</p>
+  <div class="ovibar" title="11 pages"><i style="width:29%"></i></div>
+  <p><span class="lang-en">The supplement&#x27;s second half: the sun meditated in its six risings, each company of gods, metres, seasons and breaths re-entering the sun to become the Self; the Self kindled like fire in the heart; the impediments that weave the net of infatuation; two cautionary stories — Bṛhaspati&#x27;s false science for the Asuras, and gods and demons alike schooled by a pondering Brahmā — and a final khaṇḍa on the essence of the Veda and the splendour in the heart, ending where the book began, with Om.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>पूरक भागाचा दुसरा अर्धा भाग: सूर्याचे त्याच्या सहा उगवणींत केलेले ध्यान, देव, छंद, ऋतू व प्राण यांचा प्रत्येक समूह आत्मा बनण्यासाठी सूर्यांत पुन्हा प्रवेश करणारा; हृदयात अग्नीप्रमाणे पेटलेला आत्मा; मोहाचे जाळे विणणारे अडथळे; दोन सावधगिरीच्या कथा — असुरांसाठी बृहस्पतीचे खोटे शास्त्र, आणि विचार करणाऱ्या ब्रह्माने शिकवलेले देव व दानव दोघेही — आणि वेदाच्या सारावरील व हृदयातील तेजावरील अंतिम खंड, ग्रंथ जिथून सुरू झाला तिथेच, ॐ ने, संपणारा.</span></p>
+</a>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Maitrāyaṇīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">मैत्रायणीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'maitrayaniya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

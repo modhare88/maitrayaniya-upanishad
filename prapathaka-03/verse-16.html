@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Maitrāyaṇīya 3.5 — Prapāṭhaka 3 — The Two Selves and the Guṇas: The Elemental Soul and the Lord Within: “अथान्यत्राप्युक्तं संमोहो भयं विषादो निद्रा तन्द्री व्रणो जरा शोकः क्षुत्पिपासा कार्पण्यं क्रोधो…” — English and Marathi translation, word-by-word analysis and commentary. Maitrāyaṇīya Upaniṣad Study.">
+<title>Maitrāyaṇīya 3.5 — Prapāṭhaka 3 — The Two Selves and the Guṇas: The Elemental Soul and the Lord Within</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Maitrāyaṇīya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Maitrāyaṇīya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Prapāṭhaka 3 — The Two Selves and the Guṇas: The Elemental Soul and the Lord Within</a><span>&rsaquo;</span>
+  <span class="here">Khaṇḍa 3.5</span>
+</div>
+<h1>Khaṇḍa 3.5</h1>
+<p class="meta">Prapāṭhaka 3 &middot; तृतीयः प्रपाठकः — भूतात्मा गुणाश्च &middot; Khaṇḍa 16 of 73</p>
+<p class="chandas">Form &middot; gadya (prose) &middot; Prose (gadya) — 3 sentences (counted from the received text)</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">अथान्यत्राप्युक्तं संमोहो भयं विषादो निद्रा तन्द्री व्रणो जरा शोकः क्षुत्पिपासा कार्पण्यं क्रोधो नास्तिक्यमज्ञानं मात्सर्यं वैकारुण्यं मूढत्वं निर्व्रीडत्वं निकृतत्वमुद्धातत्वमसमत्वमिति तामसान्वितस्तृष्णा स्नेहो रागो लोभो हिंसा रतिर्दृष्टिव्यापृतत्वमीर्ष्या काममवस्थितत्वं चञ्चलत्वं जिहीर्षार्थोपार्जनं मित्रानुग्रहणं परिग्रहावलम्बोऽनिष्टेष्विन्द्रियार्थेषु द्विष्टिरिष्टेश्वभिषङ्ग इति राजसान्वितैः परिपूर्ण एतैरभिभूत इत्ययं भूतात्मा तस्मान्नानारूपाण्याप्नोतीत्याप्नोतीति ॥</div>
+  <div class="verse-iast">athānyatrāpyuktaṃ saṃmoho bhayaṃ viṣādo nidrā tandrī vraṇo jarā śokaḥ kṣutpipāsā kārpaṇyaṃ krodho nāstikyamajñānaṃ mātsaryaṃ vaikāruṇyaṃ mūḍhatvaṃ nirvrīḍatvaṃ nikṛtatvamuddhātatvamasamatvamiti tāmasānvitastṛṣṇā sneho rāgo lobho hiṃsā ratirdṛṣṭivyāpṛtatvamīrṣyā kāmamavasthitatvaṃ cañcalatvaṃ jihīrṣārthopārjanaṃ mitrānugrahaṇaṃ parigrahāvalambo&#x27;niṣṭeṣvindriyārtheṣu dviṣṭiriṣṭeśvabhiṣaṅga iti rājasānvitaiḥ paripūrṇa etairabhibhūta ityayaṃ bhūtātmā tasmānnānārūpāṇyāpnotītyāpnotīti ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अथ अन्यत्र अपि उक्तम् । संमोहः भयम् विषादः निद्रा तन्द्री व्रणः जरा शोकः क्षुत्-पिपासा कार्पण्यम् क्रोधः नास्तिक्यम् अ-ज्ञानम् मात्सर्यम् वै-कारुण्यम् मूढत्वम् निर्व्रीडत्वम् निकृतत्वम् उद्धातत्वम् असमत्वम् इति तामस-अन्वितः । तृष्णा स्नेहः रागः लोभः हिंसा रतिः दृष्टि-व्यापृतत्वम् ईर्ष्या कामम् अवस्थितत्वम् चञ्चलत्वम् जिहीर्षा अर्थ-उपार्जनम् मित्र-अनुग्रहणम् परिग्रह-अवलम्बः अनिष्टेषु इन्द्रिय-अर्थेषु द्विष्टिः इष्टेषु अभिषङ्गः इति राजस-अन्वितैः परिपूर्णः एतैः अभिभूतः इति अयम् भूतात्मा तस्मात् नाना-रूपाणि आप्नोति इति आप्नोति इति ।</div><div class="vig-iast">atha anyatra api uktam | saṃmohaḥ bhayam viṣādaḥ nidrā tandrī vraṇaḥ jarā śokaḥ kṣut-pipāsā kārpaṇyam krodhaḥ nāstikyam a-jñānam mātsaryam vai-kāruṇyam mūḍhatvam nirvrīḍatvam nikṛtatvam uddhātatvam asamatvam iti tāmasa-anvitaḥ | tṛṣṇā snehaḥ rāgaḥ lobhaḥ hiṃsā ratiḥ dṛṣṭi-vyāpṛtatvam īrṣyā kāmam avasthitatvam cañcalatvam jihīrṣā artha-upārjanam mitra-anugrahaṇam parigraha-avalambaḥ aniṣṭeṣu indriya-artheṣu dviṣṭiḥ iṣṭeṣu abhiṣaṅgaḥ iti rājasa-anvitaiḥ paripūrṇaḥ etaiḥ abhibhūtaḥ iti ayam bhūtātmā tasmāt nānā-rūpāṇi āpnoti iti āpnoti iti |</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अथ अन्यत्र अपि उक्तम् । संमोहः भयम् विषादः निद्रा तन्द्री व्रणः जरा शोकः क्षुत्-पिपासा कार्पण्यम् क्रोधः नास्तिक्यम् अ-ज्ञानम् मात्सर्यम् वै-कारुण्यम् मूढत्वम् निर्व्रीडत्वम् निकृतत्वम् उद्धातत्वम् असमत्वम् इति । (अयम् भूतात्मा) तामस-अन्वितः । तृष्णा स्नेहः रागः लोभः हिंसा रतिः दृष्टि-व्यापृतत्वम् ईर्ष्या कामम् अवस्थितत्वम् चञ्चलत्वम् जिहीर्षा अर्थ-उपार्जनम् मित्र-अनुग्रहणम् परिग्रह-अवलम्बः अनिष्टेषु इन्द्रिय-अर्थेषु द्विष्टिः इष्टेषु अभिषङ्गः इति । राजस-अन्वितैः परिपूर्णः, एतैः अभिभूतः इति अयम् भूतात्मा । तस्मात् (सः) नाना-रूपाणि आप्नोति इति आप्नोति इति ।</div><div class="vig-iast">atha anyatra api uktam | saṃmohaḥ bhayam viṣādaḥ nidrā tandrī vraṇaḥ jarā śokaḥ kṣut-pipāsā kārpaṇyam krodhaḥ nāstikyam a-jñānam mātsaryam vai-kāruṇyam mūḍhatvam nirvrīḍatvam nikṛtatvam uddhātatvam asamatvam iti | (ayam bhūtātmā) tāmasa-anvitaḥ | tṛṣṇā snehaḥ rāgaḥ lobhaḥ hiṃsā ratiḥ dṛṣṭi-vyāpṛtatvam īrṣyā kāmam avasthitatvam cañcalatvam jihīrṣā artha-upārjanam mitra-anugrahaṇam parigraha-avalambaḥ aniṣṭeṣu indriya-artheṣu dviṣṭiḥ iṣṭeṣu abhiṣaṅgaḥ iti | rājasa-anvitaiḥ paripūrṇaḥ, etaiḥ abhibhūtaḥ iti ayam bhūtātmā | tasmāt (saḥ) nānā-rūpāṇi āpnoti iti āpnoti iti |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>“It hath also been said elsewhere, ‘Confusion, fear, despondency, drowsiness, sloth, inattention, old age, sorrow, hunger, thirst, niggardliness, wrath, atheism, ignorance, envy, mercilessness, folly, shamelessness, irresolution, rashness, fickleness, — these are the effects of (the quality of) darkness. Internal thirst, fondness, inordinate affection, covetousness, maleficence, love, hatred, dissimulation, jealousy, fruitless, restlessness, caprice, excitement, emulation, pursuit of wealth, conciliation of friends, dependence upon one’s family, aversion to undesired sensual objects, attachment to those desired, backbiting, largess-scattering — these are the effects of (the quality of) passion. With these it is filled, by these it is overpowered ; therefore this elemental soul assumes various forms — assumes various forms.’</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;दुसरीकडेही असे म्हटले आहे, &#x27;गोंधळ, भीती, विषाद, तंद्रा, आळस, अनवधान, वार्धक्य, शोक, भूक, तहान, कृपणता, क्रोध, नास्तिकता, अज्ञान, मत्सर, निर्दयता, मूढता, निर्लज्जता, अस्थिरता, धाडस, चंचलता — ही (तमो)गुणाची कार्ये आहेत. आंतरिक तृष्णा, स्नेह, अति आसक्ती, लोभ, हिंसा, प्रेम, द्वेष, ढोंग, ईर्ष्या, निष्फळता, अस्वस्थता, लहरीपणा, आवेश, स्पर्धा, धनार्जनाचा पाठलाग, मित्रांचे अनुकूलन, कुटुंबावरील अवलंबन, नको असलेल्या इंद्रियविषयांबद्दल तिरस्कार, हव्या असलेल्यांबद्दल आसक्ती, चुगली, औदार्याने विखुरणे — ही (रजो)गुणाची कार्ये आहेत. याने तो भरलेला आहे, यांनी तो पराभूत होतो; म्हणून हा भूतात्मा नाना रूपे धारण करतो — नाना रूपे धारण करतो.&#x27;</p></div></div>
+</div>
+
+<h2>रामतीर्थदीपिका &middot; Rāmatīrtha's Dīpikā</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>एवं स्थूलशरीरे वैराग्याय तत्स्वभावमुक्त्वा सूक्ष्मेऽपि शरीरे वैराग्याय तत्स्वभावमुपन्यस्यति &quot;अथान्यत्राप्युक्तं सम्मोहो ° तामसानि&quot; इति। सम्मोहो विपर्ययः। तन्द्री आलस्यम्। प्रमादोऽवश्यकर्तव्येष्ववधानशून्यता। जरा देहधर्मोऽप्यन्तःकरणेन जीर्णोऽहमित्यभिमानात् तद्धर्मान्तरमनुक्रान्ता। कार्पण्यं कृपणत्वं सत्यां सम्पत्तौ कदर्यता। &quot;आत्मानं धर्मकृत्यञ्च पुत्रदारांश्च पीडयन्। देवतातिथिभृत्यांश्च स कदर्य इति स्मृतः॥&quot; इति स्मृतौ कदर्यलक्षणमुक्तं, स एवेह कृपणः, तस्य भावः कार्पण्यमित्यर्थः। नास्तिक्यमामुष्मिके श्रेयसि निरये वा नास्तीति बुद्धिर्वेदाद्यनादरश्च। अज्ञानमपेक्षितार्थास्फूर्तिः। परसुखासहिष्णुत्वं मात्सर्यम्। नैष्कारुण्यं नैष्ठुर्यम्। मूढत्वमविवेकित्वं विवेकराहित्यमिति यावत्। अतो न मोहेन पौनरुक्त्यम्। निर्ह्रीडत्वमकार्यकरणेऽनपत्रपत्वम्। निराकृतित्वमनवस्थितस्वभावत्वम्। उद्धतत्वं साहसेषु निःशङ्कत्वम्। असमत्वं विषमबुद्धित्वम्। एतानि तामसानि तमोगुणोद्रेकभूतानीत्यर्थः। अन्यत् प्रसिद्धार्थम्।</p><p>राजसान्याह &quot;अन्तस्तृष्णा ° आप्नोतीति&quot; इति। अप्राप्येऽप्यर्थेऽभिलाषोऽन्तस्तृष्णा। अतस्तृष्णेति पाठे त्वतः परं राजसान्युच्यन्त इति योज्यम्। स्नेहः पुत्रदारादिषु ममताभिनिवेशः। रागस्तेष्वासक्तिरात्मताभिमानः। लोभो लब्धेषु विषयेष्वलंबुद्ध्यभावः। हिंसा परपीडा। द्विष्टिर्द्वेषः। व्याहतत्वं व्याहृताभिप्रायत्वं गूढाभिसन्धितेत्यर्थः। ईर्ष्या निरर्थकस्पर्धा। काम्यत इति कामः फलं तद्रहितं यथा स्यात् तथाऽस्थिरत्वं चाञ्चल्यं निरर्थकप्रवृत्तिमत्त्वमित्यर्थः। यद्वा अकाममाकामत्वम्, आ समन्तात् कामवत्त्वमसम्पूर्णकामत्वमित्यर्थः, अत एवास्थिरत्वमेकस्मिन् विषये स्थैर्यरहितत्वम्। चलत्वं चलचित्तत्वमगाम्भीर्यमिति यावत्। व्यग्रत्वं व्यसनिता। धनविद्यादिभिः परान् जेतुमिच्छा जिगीषा। अर्थस्य परधनक्षेत्रादेरुपार्जनं येन केनचनोपायेन सम्पादनम्। तदर्थं मित्राणामुपकारिणामनुग्रहणं दानमानसत्कारैरनुसरणम्। परिग्रहावलम्बो गृहाश्रमोत्सादः। उत्तरं वाक्यद्वयं स्पष्टम्। अभिष्वङ्गः प्रीत्यतिशयः। शुक्तस्वरोऽव्यक्तस्वरस्तत्त्वमिति यावत्। अन्नतमो बह्वन्नः स्यादित्याद्युद्देशेनान्नदानपरत्वमित्यर्थः। तुशब्दः पूर्वोक्तात् तामसाद् व्यवच्छेदार्थः। इत्येवंविधानि राजसानीत्यर्थः। एतैरित्यादिः स्पष्टार्थः। यस्मादेवं तामसराजसैश्च धर्मैरभिव्याप्तोऽयं भूतात्मा तस्मात् तद्वासनावासिततया पुनः पुनर्नानारूपाण्याप्नोतीति। अभ्यासः प्रपाठकसमाप्तिद्योतनार्थः॥ ५॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Having thus stated the nature of the gross body for the sake of dispassion, [the text] now sets forth the nature of the subtle body too, for dispassion toward it as well: &quot;athānyatrāpy uktaṁ sammohaḥ … tāmasāni&quot; — &quot;It is also said elsewhere: &#x27;Delusion … the tāmasa [qualities]&#x27;.&quot; Delusion (sammoha) is misapprehension (viparyaya). Sloth (tandrī) is laziness. Heedlessness (pramāda) is absence of attention to what must necessarily be done. Old age (jarā), though a property of the body, has passed over into being a property of that [inner organ] as well, because through the inner organ there is the identification &quot;I am old&quot;. Niggardliness (kārpaṇya) is miserliness — meanness even when wealth is present. In the Smṛti the mark of the mean man (kadarya) is stated: &quot;Tormenting himself and his religious duty, his sons and wife, the gods, guests and servants — he is remembered as a kadarya.&quot; That same man is here the miser (kṛpaṇa); the state of being him is kārpaṇya — such is the sense. Atheism (nāstikya) is the notion that there is no good in the other world and no hell, and disregard for the Veda and the rest. Ignorance (ajñāna) is the non-manifestation of the object to be known. Envy (mātsarya) is intolerance of another&#x27;s happiness. Mercilessness (naiṣkāruṇya) is cruelty. Folly (mūḍhatva) is lack of discrimination — that is, absence of discrimination. Hence there is no redundancy with [sam-]moha (delusion). Shamelessness (nirhrīḍatva) is want of bashfulness in doing what should not be done. Irresolution (nirākṛtitva) is having an unsettled nature. Rashness (uddhatatva) is fearlessness in violent deeds. Inequality (asamatva) is having an uneven mind. These are the tāmasa [qualities], arisen from the predominance of the guṇa tamas — such is the sense. The rest is of well-known meaning.</p><p>[The text] states the rājasa [qualities]: &quot;antastṛṣṇā … āpnotīti&quot; — &quot;Inner thirst … it attains.&quot; Inner thirst (antastṛṣṇā) is longing even for an object that cannot be obtained. On the reading atas tṛṣṇā, the construction is: &quot;From this point the rājasa [qualities] are stated.&quot; Fondness (sneha) is the clinging of &quot;mine&quot;-feeling toward sons, wife and so on. Passion (rāga) is attachment to them, the conceit of [their being] oneself. Covetousness (lobha) is the absence of the sense of &quot;enough&quot; with regard to objects already obtained. Maleficence (hiṁsā) is harming others. Hatred (dviṣṭi) is aversion (dveṣa). Dissimulation (vyāhatatva) is having one&#x27;s intention concealed — that is, hidden design — such is the sense. Jealousy (īrṣyā) is purposeless rivalry. Kāma is what is desired, the fruit; [to act] in such a way as to be devoid of that [fruit] — and unsteadiness (asthiratva) is restlessness, the possession of purposeless activity — such is the sense. Or else: akāmam is ākāmatva — ā [means] &quot;on all sides&quot;, hence being possessed of desire on all sides, incompleteness of desire — such is the sense; for that very reason unsteadiness is absence of steadiness in a single object. Caprice (calatva) is having a wandering mind — that is, lack of depth. Excitement (vyagratva) is addiction. Emulation (jigīṣā) is the desire to conquer others by wealth, learning and so on. The acquisition of wealth — of another&#x27;s property, fields and so on — is its obtaining by any means whatsoever. For that purpose, the conciliation of friends, of benefactors, is following [them] with gifts, honour and hospitality. Dependence on family (parigrahāvalamba) is the destruction of the householder&#x27;s stage. The next two sentences are clear. Attachment (abhiṣvaṅga) is excess of affection. Śuktasvara is [one] of indistinct voice — so much [for that]. Annatama: &quot;may he have much food&quot; — with aims such as this, devotedness to the giving of food — such is the sense. The word tu (&quot;but&quot;) serves to mark the distinction from the tāmasa [qualities] stated before. Such-like are the rājasa [qualities] — such is the sense. &quot;By these&quot; and what follows is of clear meaning. Since this elemental soul is thus pervaded by the tāmasa and rājasa qualities, therefore, being perfumed by their latent impressions (vāsanā), it attains manifold forms again and again. The repetition [of āpnoti] serves to indicate the end of the prapāṭhaka. ॥ 5 ॥</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अशा प्रकारे वैराग्यासाठी स्थूल शरीराचे स्वरूप सांगून, (मूल) आता त्याविषयीही वैराग्यासाठी सूक्ष्म शरीराचे स्वरूपही मांडते: &#x27;अथान्यत्राप्युक्तं सम्मोहः … तामसानि&#x27; — &#x27;दुसरीकडेही असे म्हटले आहे: &#x27;मोह … तामस (गुण)&#x27;.&#x27; मोह (संमोह) म्हणजे विपर्यय (विपर्यय). तंद्रा (तन्द्री) म्हणजे आळस. प्रमाद (प्रमाद) म्हणजे अवश्य करावयाच्या गोष्टींकडे लक्ष नसणे. वार्धक्य (जरा), शरीराचा धर्म असूनही, त्या (अंतःकरणाचा) देखील धर्म बनले आहे, कारण अंतःकरणाद्वारे &#x27;मी म्हातारा आहे&#x27; असे तादात्म्य होते. कृपणता (कार्पण्य) म्हणजे कंजूषपणा — संपत्ती असूनही क्षुद्रता. स्मृतीत कदर्याचे (कदर्य) लक्षण सांगितले आहे: &#x27;स्वतःला व आपल्या धर्मकृत्याला, पुत्रांना व पत्नीला, देवांना, अतिथींना व सेवकांना त्रास देणारा — तो कदर्य म्हणून स्मरला जातो.&#x27; तोच मनुष्य येथे कृपण (कृपण) आहे; त्याची अवस्था म्हणजे कार्पण्य — असा अर्थ. नास्तिकता (नास्तिक्य) म्हणजे परलोकात काही हित नाही व नरक नाही ही कल्पना, आणि वेद इत्यादींचा अनादर. अज्ञान (अज्ञान) म्हणजे जाणावयाच्या विषयाचे न उमगणे. मत्सर (मात्सर्य) म्हणजे दुसऱ्याचे सुख सहन न होणे. निर्दयता (नैष्कारुण्य) म्हणजे क्रूरता. मूढता (मूढत्व) म्हणजे विवेकाचा अभाव — म्हणजे विवेक नसणे. म्हणून (सं)मोहाशी (मोह) पुनरावृत्ती होत नाही. निर्लज्जता (निर्ह्रीडत्व) म्हणजे जे करू नये ते करण्यात संकोच नसणे. अस्थिरता (निराकृतित्व) म्हणजे अस्थिर स्वभाव असणे. धाडस (उद्धतत्व) म्हणजे हिंसक कृत्यांत निर्भयता. असमानता (असमत्व) म्हणजे असमान मन असणे. हे तामस (गुण) आहेत, तमो (तमस्) गुणाच्या प्राधान्यामुळे उत्पन्न झालेले — असा अर्थ. बाकीच्याचा अर्थ सुप्रसिद्ध आहे.</p><p>(मूल) राजस (गुण) सांगते: &#x27;अन्तस्तृष्णा … आप्नोतीति&#x27; — &#x27;आंतरिक तृष्णा … तो प्राप्त करतो.&#x27; आंतरिक तृष्णा (अन्तस्तृष्णा) म्हणजे जे मिळूच शकत नाही अशा विषयाचीही आस. अतस्तृष्णा या पाठावर, अन्वय असा: &#x27;या बिंदूपासून राजस (गुण) सांगितले आहेत.&#x27; स्नेह (स्नेह) म्हणजे पुत्र, पत्नी इत्यादींबद्दल &#x27;माझे&#x27; या भावनेची चिकटणी. राग (राग) म्हणजे त्यांच्याबद्दल आसक्ती, (ते) स्वतःच असल्याचा अभिमान. लोभ (लोभ) म्हणजे आधीच मिळालेल्या विषयांबद्दल &#x27;पुरे&#x27; या भावनेचा अभाव. हिंसा (हिंसा) म्हणजे दुसऱ्यांना इजा करणे. द्विष्टी (द्विष्टि) म्हणजे द्वेष (द्वेष). ढोंग (व्याहतत्व) म्हणजे आपला हेतू लपवलेला असणे — म्हणजे गुप्त योजना — असा अर्थ. ईर्ष्या (ईर्ष्या) म्हणजे हेतुरहित चढाओढ. काम म्हणजे जे इच्छिले जाते ते, फळ; त्या (फळाने) रहित होईल अशा प्रकारे (वागणे) — आणि अस्थिरता (अस्थिरत्व) म्हणजे अस्वस्थता, हेतुरहित क्रियेचा असणे — असा अर्थ. किंवा: अकामम् म्हणजे आकामत्व — आ (म्हणजे) &#x27;सर्व बाजूंनी&#x27;, म्हणून सर्व बाजूंनी कामनेने युक्त असणे, कामनेची अपूर्णता — असा अर्थ; त्याच कारणास्तव अस्थिरता म्हणजे एका विषयातील स्थिरतेचा अभाव. लहरीपणा (चलत्व) म्हणजे फिरते मन असणे — म्हणजे गंभीरतेचा अभाव. आवेश (व्यग्रत्व) म्हणजे व्यसन. स्पर्धा (जिगीषा) म्हणजे धन, विद्या इत्यादींनी दुसऱ्यांना जिंकण्याची इच्छा. धनार्जन — दुसऱ्याची मालमत्ता, शेते इत्यादींचे — म्हणजे कोणत्याही मार्गाने ते मिळवणे. त्या उद्देशाने, मित्रांचे, उपकारकर्त्यांचे, अनुकूलन म्हणजे भेटवस्तू, सन्मान व आदरातिथ्य यांनी (त्यांच्या) मागे लागणे. कुटुंबावरील अवलंबन (परिग्रहावलम्ब) म्हणजे गृहस्थाश्रमाचा नाश. पुढील दोन वाक्ये स्पष्ट आहेत. आसक्ती (अभिष्वङ्ग) म्हणजे प्रेमाचा अतिरेक. शुक्तस्वर म्हणजे अस्पष्ट आवाजाचा (एक) — इतके (त्याबद्दल). अन्नतम: &#x27;त्याला पुष्कळ अन्न मिळो&#x27; — अशा प्रकारच्या उद्देशांसह, अन्नदानाची तत्परता — असा अर्थ. तु (&#x27;पण&#x27;) हा शब्द आधी सांगितलेल्या तामस (गुणां)पासून भेद दर्शवण्यासाठी आहे. अशा प्रकारचे राजस (गुण) आहेत — असा अर्थ. &#x27;यांनी&#x27; व पुढील भागाचा अर्थ स्पष्ट आहे. हा भूतात्मा अशा प्रकारे तामस व राजस गुणांनी व्याप्त असल्याने, म्हणून, त्यांच्या वासनांनी (वासना) सुगंधित होऊन, तो पुन्हा पुन्हा नाना रूपे प्राप्त करतो. (आप्नोति ची) पुनरावृत्ती प्रपाठकाचा शेवट दर्शवण्यासाठी आहे. ॥ ५ ॥</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्यत्र</span>
+    <span class="word-iast">anyatra</span>
+  </div>
+  <div><span class="word-grammar">indecl.</span></div>
+  <div class="word-form">In this khaṇḍa: anyatra (in athānyatra)</div>
+  <p class="word-meaning lang-en">elsewhere — in another passage of scripture</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुसरीकडे — श्रुतीच्या दुसऱ्या भागात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संमोहः</span>
+    <span class="word-iast">saṃmohaḥ</span>
+  </div>
+  <div><span class="word-grammar">sam-√muh, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: saṃmohaḥ</div>
+  <p class="word-meaning lang-en">confusion, delusion (Dīpikā: viparyayaḥ, misapprehension)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोंधळ, मोह (दीपिका: विपर्ययः, विपरीत ग्रहण)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भयम्</span>
+    <span class="word-iast">bhayam</span>
+  </div>
+  <div><span class="word-grammar">bhaya, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: bhayaṃ</div>
+  <p class="word-meaning lang-en">fear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भीती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विषादः</span>
+    <span class="word-iast">viṣādaḥ</span>
+  </div>
+  <div><span class="word-grammar">vi-√sad, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: viṣādaḥ</div>
+  <p class="word-meaning lang-en">despondency, dejection</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषाद, खिन्नता</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निद्रा</span>
+    <span class="word-iast">nidrā</span>
+  </div>
+  <div><span class="word-grammar">nidrā, nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: nidrā</div>
+  <p class="word-meaning lang-en">sleep, drowsiness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झोप, तंद्रा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तन्द्री</span>
+    <span class="word-iast">tandrī</span>
+  </div>
+  <div><span class="word-grammar">tandrī, nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: tandrī</div>
+  <p class="word-meaning lang-en">sloth, languor (Dīpikā: ālasyam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आळस, सुस्ती (दीपिका: आलस्यम्)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्रणः</span>
+    <span class="word-iast">vraṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">vraṇa, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: vraṇaḥ</div>
+  <p class="word-meaning lang-en">a wound, sore — as printed (the Dīpikā glosses in this part of the list pramādaḥ: heedlessness, want of attention to what must be done)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्रण, फोड — छापील पाठ असा (दीपिका यादीच्या या भागात प्रमादः असा अर्थ देते: निष्काळजीपणा, करावयाच्या गोष्टींकडे लक्ष नसणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जरा</span>
+    <span class="word-iast">jarā</span>
+  </div>
+  <div><span class="word-grammar">jarā, nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: jarā</div>
+  <p class="word-meaning lang-en">old age (Dīpikā: though a property of the body, it is counted here because, through the inner organ, one conceives &#x27;I am old&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वार्धक्य (दीपिका: शरीराचा धर्म असूनही येथे मोजले आहे, कारण अंतःकरणाद्वारे &#x27;मी म्हातारा आहे&#x27; अशी कल्पना होते)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शोकः</span>
+    <span class="word-iast">śokaḥ</span>
+  </div>
+  <div><span class="word-grammar">śoka, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: śokaḥ</div>
+  <p class="word-meaning lang-en">sorrow, grief</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शोक, दुःख</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्षुत्पिपासा</span>
+    <span class="word-iast">kṣutpipāsā</span>
+  </div>
+  <div><span class="word-grammar">kṣudh-pipāsā (dvandva), nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: kṣutpipāsā</div>
+  <p class="word-meaning lang-en">hunger and thirst</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूक व तहान</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कार्पण्यम्</span>
+    <span class="word-iast">kārpaṇyam</span>
+  </div>
+  <div><span class="word-grammar">kṛpaṇa-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: kārpaṇyaṃ</div>
+  <p class="word-meaning lang-en">niggardliness (Dīpikā: stinginess though wealth is present — the kadarya who pinches himself, his family, the gods, guests and servants)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृपणता (दीपिका: संपत्ती असूनही कंजूषपणा — स्वतःला, कुटुंबाला, देवांना, अतिथींना व सेवकांना चिमटे घेणारा कदर्य)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्रोधः</span>
+    <span class="word-iast">krodhaḥ</span>
+  </div>
+  <div><span class="word-grammar">krodha, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: krodhaḥ</div>
+  <p class="word-meaning lang-en">wrath, anger</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्रोध, राग</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नास्तिक्यम्</span>
+    <span class="word-iast">nāstikyam</span>
+  </div>
+  <div><span class="word-grammar">nāstika-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: nāstikyam</div>
+  <p class="word-meaning lang-en">atheism, unbelief (Dīpikā: the notion that there is nothing beyond, no heaven or hell to win or shun, and disregard of the Veda)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नास्तिकता, अविश्वास (दीपिका: पलीकडे काही नाही, मिळवण्यासारखा किंवा टाळण्यासारखा स्वर्ग किंवा नरक नाही ही कल्पना, आणि वेदाचा अनादर)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अज्ञानम्</span>
+    <span class="word-iast">ajñānam</span>
+  </div>
+  <div><span class="word-grammar">a-jñāna, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: ajñānam (the merged mūla writes amaGYānam, an unconverted ITRANS token)</div>
+  <p class="word-meaning lang-en">ignorance (Dīpikā: the non-appearance of what one needs to know)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञान (दीपिका: जाणावयास हवे त्याचे न उमगणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मात्सर्यम्</span>
+    <span class="word-iast">mātsaryam</span>
+  </div>
+  <div><span class="word-grammar">matsara-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: mātsaryaṃ</div>
+  <p class="word-meaning lang-en">envy (Dīpikā: para-sukha-asahiṣṇutvam, inability to bear another&#x27;s happiness)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मत्सर (दीपिका: परसुखासहिष्णुत्वम्, दुसऱ्याचे सुख सहन न होणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वैकारुण्यम्</span>
+    <span class="word-iast">vaikāruṇyam</span>
+  </div>
+  <div><span class="word-grammar">vi-kāruṇya, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: vaikāruṇyaṃ</div>
+  <p class="word-meaning lang-en">mercilessness (Dīpikā: naiṣkāruṇyam, naiṣṭhuryam — pitiless hardness)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्दयता (दीपिका: नैष्कारुण्यम्, नैष्ठुर्यम् — दयारहित कठोरता)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूढत्वम्</span>
+    <span class="word-iast">mūḍhatvam</span>
+  </div>
+  <div><span class="word-grammar">mūḍha-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: mūḍhatvaṃ</div>
+  <p class="word-meaning lang-en">folly, dullness (Dīpikā: avivekitvam, want of discrimination — hence no mere repetition of saṃmoha)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूढता, मंदता (दीपिका: अविवेकित्वम्, विवेकाचा अभाव — म्हणून संमोहाची केवळ पुनरावृत्ती नव्हे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्व्रीडत्वम्</span>
+    <span class="word-iast">nirvrīḍatvam</span>
+  </div>
+  <div><span class="word-grammar">nirvrīḍa-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: nirvrīḍatvaṃ</div>
+  <p class="word-meaning lang-en">shamelessness (Dīpikā: nirhrīḍatvam — no embarrassment in doing what should not be done)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्लज्जता (दीपिका: निर्ह्रीडत्वम् — जे करू नये ते करण्यात संकोच नसणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निकृतत्वम्</span>
+    <span class="word-iast">nikṛtatvam</span>
+  </div>
+  <div><span class="word-grammar">nikṛta-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: nikṛtatvaṃ</div>
+  <p class="word-meaning lang-en">irresolution, unsettledness (Dīpikā: nirākṛtitvam, anavasthita-svabhāvatvam — a nature never settled)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अस्थिरता, अनिश्चितता (दीपिका: निराकृतित्वम्, अनवस्थितस्वभावत्वम् — कधीही स्थिर न होणारा स्वभाव)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उद्धातत्वम्</span>
+    <span class="word-iast">uddhātatvam</span>
+  </div>
+  <div><span class="word-grammar">uddhata-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: uddhātatvaṃ (as printed)</div>
+  <p class="word-meaning lang-en">rashness, arrogance (Dīpikā: uddhatatvam — fearlessness in reckless ventures)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धाडस, उद्धटपणा (दीपिका: उद्धतत्वम् — बेदरकार उद्योगांत निर्भयता)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असमत्वम्</span>
+    <span class="word-iast">asamatvam</span>
+  </div>
+  <div><span class="word-grammar">a-sama-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: asamatvaṃ</div>
+  <p class="word-meaning lang-en">fickleness, unevenness of mind (Dīpikā: viṣama-buddhitvam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चंचलता, मनाची असमानता (दीपिका: विषमबुद्धित्वम्)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तामसान्वितः</span>
+    <span class="word-iast">tāmasānvitaḥ</span>
+  </div>
+  <div><span class="word-grammar">tāmasa-anvita, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: tāmasānvitaḥ (in tāmasānvitastṛṣṇā)</div>
+  <p class="word-meaning lang-en">(the elemental soul is) endowed with these qualities of darkness, tamas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(भूतात्मा) तमोगुणाच्या या गुणांनी युक्त</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तृष्णा</span>
+    <span class="word-iast">tṛṣṇā</span>
+  </div>
+  <div><span class="word-grammar">tṛṣṇā, nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: tṛṣṇā</div>
+  <p class="word-meaning lang-en">thirst, craving (Dīpikā: antaḥ-tṛṣṇā, longing even for what cannot be obtained)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तृष्णा, लालसा (दीपिका: अन्तस्तृष्णा, जे मिळूच शकत नाही त्याचीही आस)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्नेहः</span>
+    <span class="word-iast">snehaḥ</span>
+  </div>
+  <div><span class="word-grammar">sneha, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: snehaḥ</div>
+  <p class="word-meaning lang-en">fondness, affection (Dīpikā: clinging fondness for sons, wife and the like)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्नेह, प्रेम (दीपिका: पुत्र, पत्नी इत्यादींबद्दल चिकटणारा स्नेह)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रागः</span>
+    <span class="word-iast">rāgaḥ</span>
+  </div>
+  <div><span class="word-grammar">rāga, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: rāgaḥ</div>
+  <p class="word-meaning lang-en">passionate attachment (Dīpikā: absorption in them with the conceit of being one with them)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आसक्तिपूर्ण राग (दीपिका: त्यांच्याशी एक असल्याच्या अभिमानाने त्यांत लीन होणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोभः</span>
+    <span class="word-iast">lobhaḥ</span>
+  </div>
+  <div><span class="word-grammar">lobha, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: lobhaḥ</div>
+  <p class="word-meaning lang-en">covetousness (Dīpikā: having no sense of &#x27;enough&#x27; with things already gained)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोभ (दीपिका: आधीच मिळालेल्या गोष्टींबद्दल &#x27;पुरे&#x27; ही भावना नसणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हिंसा</span>
+    <span class="word-iast">hiṃsā</span>
+  </div>
+  <div><span class="word-grammar">hiṃsā, nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: hiṃsā</div>
+  <p class="word-meaning lang-en">harming, maleficence (Dīpikā: para-pīḍā, injuring others)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हिंसा, हानी पोहोचवणे (दीपिका: परपीडा, दुसऱ्यांना इजा करणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रतिः</span>
+    <span class="word-iast">ratiḥ</span>
+  </div>
+  <div><span class="word-grammar">rati, nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: ratiḥ (in ratirdṛṣṭi-)</div>
+  <p class="word-meaning lang-en">delight, love, pleasure in</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रती, प्रेम, (त्यात) आनंद</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृष्टिव्यापृतत्वम्</span>
+    <span class="word-iast">dṛṣṭivyāpṛtatvam</span>
+  </div>
+  <div><span class="word-grammar">dṛṣṭi-vyāpṛta-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: dṛṣṭivyāpṛtatvaṃ</div>
+  <p class="word-meaning lang-en">having one&#x27;s attention engaged elsewhere — dissimulation (the Dīpikā glosses in this stretch vyāhatatvam: one&#x27;s real intent concealed, hidden design)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लक्ष दुसरीकडे गुंतलेले असणे — ढोंग (दीपिका या भागात व्याहतत्वम् असा अर्थ देते: खरा हेतू लपवलेला, गुप्त योजना)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ईर्ष्या</span>
+    <span class="word-iast">īrṣyā</span>
+  </div>
+  <div><span class="word-grammar">īrṣyā, nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: īrṣyā</div>
+  <p class="word-meaning lang-en">jealousy (Dīpikā: nirarthaka-spardhā, groundless rivalry)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ईर्ष्या (दीपिका: निरर्थक स्पर्धा, विनाकारण चढाओढ)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कामम्</span>
+    <span class="word-iast">kāmam</span>
+  </div>
+  <div><span class="word-grammar">kāma, acc. sg. m. (as printed)</span></div>
+  <div class="word-form">In this khaṇḍa: kāmam (in kāmamavasthitatvaṃ)</div>
+  <p class="word-meaning lang-en">desire — or its fruit (Dīpikā: kāmyate iti kāmaḥ = phalam, the fruit that is aimed at; or read a-kāmam ā-kāmatvam, desire on every side, i.e. desire never complete)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामना — किंवा तिचे फळ (दीपिका: काम्यते इति कामः = फलम्, ज्याचा उद्देश धरला जातो ते फळ; किंवा अकामम् आकामत्वम् असा पाठ — सर्व बाजूंनी कामना, म्हणजे कधीही पूर्ण न होणारी कामना)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवस्थितत्वम्</span>
+    <span class="word-iast">avasthitatvam</span>
+  </div>
+  <div><span class="word-grammar">avasthita-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: avasthitatvaṃ</div>
+  <p class="word-meaning lang-en">as printed, &#x27;the state of standing&#x27; (the Dīpikā glosses the sense as asthiratvam — instability, never resting settled on one object)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>छापील पाठ, &#x27;उभे राहण्याची अवस्था&#x27; (दीपिका अर्थ अस्थिरत्वम् असा देते — अस्थिरता, एका विषयावर कधीही स्थिर न राहणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चञ्चलत्वम्</span>
+    <span class="word-iast">cañcalatvam</span>
+  </div>
+  <div><span class="word-grammar">cañcala-tva, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: cañcalatvaṃ</div>
+  <p class="word-meaning lang-en">restlessness, caprice (Dīpikā: cala-cittatvam, a moving mind, want of gravity)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अस्वस्थता, लहरीपणा (दीपिका: चलचित्तत्वम्, फिरते मन, गंभीरतेचा अभाव)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जिहीर्षा</span>
+    <span class="word-iast">jihīrṣā</span>
+  </div>
+  <div><span class="word-grammar">√hṛ (desid.), noun, nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: jihīrṣā (in jihīrṣārthopārjanam)</div>
+  <p class="word-meaning lang-en">the wish to seize, to grab (Dīpikā glosses jigīṣā: the wish to conquer others by wealth, learning and the like)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पकडण्याची, हिसकावण्याची इच्छा (दीपिका जिगीषा असा अर्थ देते: धन, विद्या इत्यादींनी दुसऱ्यांना जिंकण्याची इच्छा)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्थोपार्जनम्</span>
+    <span class="word-iast">arthopārjanam</span>
+  </div>
+  <div><span class="word-grammar">artha-upārjana, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: arthopārjanaṃ</div>
+  <p class="word-meaning lang-en">the acquisition of wealth (Dīpikā: getting others&#x27; wealth and fields by any means whatever)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनार्जन (दीपिका: कोणत्याही मार्गाने दुसऱ्यांचे धन व शेते मिळवणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मित्रानुग्रहणम्</span>
+    <span class="word-iast">mitrānugrahaṇam</span>
+  </div>
+  <div><span class="word-grammar">mitra-anugrahaṇa, nom. sg. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: mitrānugrahaṇaṃ</div>
+  <p class="word-meaning lang-en">the courting of friends (Dīpikā: attending on one&#x27;s benefactors with gifts, honour and respect)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मित्रांना अनुकूल करणे (दीपिका: भेटवस्तू, सन्मान व आदर यांनी आपल्या उपकारकर्त्यांची सेवा करणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिग्रहावलम्बः</span>
+    <span class="word-iast">parigrahāvalambaḥ</span>
+  </div>
+  <div><span class="word-grammar">parigraha-avalamba, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: parigrahāvalambo (in parigrahāvalambo&#x27;niṣṭeṣu)</div>
+  <p class="word-meaning lang-en">dependence on one&#x27;s household and possessions (Dīpikā: clinging to the householder&#x27;s establishment)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुटुंब व मालमत्ता यांवरील अवलंबन (दीपिका: गृहस्थाच्या व्यवस्थेला चिकटणे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रियार्थेषु</span>
+    <span class="word-iast">indriyārtheṣu</span>
+  </div>
+  <div><span class="word-grammar">indriya-artha, loc. pl. m.</span></div>
+  <div class="word-form">In this khaṇḍa: indriyārtheṣu (in aniṣṭeṣvindriyārtheṣu)</div>
+  <p class="word-meaning lang-en">among the objects of the senses — undesired and desired</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांच्या विषयांमध्ये — नको असलेले व हवे असलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्विष्टिः</span>
+    <span class="word-iast">dviṣṭiḥ</span>
+  </div>
+  <div><span class="word-grammar">dviṣṭi, nom. sg. f.</span></div>
+  <div class="word-form">In this khaṇḍa: dviṣṭiḥ (in dviṣṭiriṣṭeṣu)</div>
+  <p class="word-meaning lang-en">aversion, hatred — towards undesired sense-objects (Dīpikā: dveṣaḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिरस्कार, द्वेष — नको असलेल्या इंद्रियविषयांबद्दल (दीपिका: द्वेषः)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभिषङ्गः</span>
+    <span class="word-iast">abhiṣaṅgaḥ</span>
+  </div>
+  <div><span class="word-grammar">abhi-√sañj, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: abhiṣaṅga (in iṣṭeśvabhiṣaṅga)</div>
+  <p class="word-meaning lang-en">attachment, clinging — to desired sense-objects (Dīpikā: prīty-atiśayaḥ, excess of fondness)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आसक्ती, चिकटणे — हव्या असलेल्या इंद्रियविषयांना (दीपिका: प्रीत्यतिशयः, प्रेमाचा अतिरेक)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राजसान्वितैः</span>
+    <span class="word-iast">rājasānvitaiḥ</span>
+  </div>
+  <div><span class="word-grammar">rājasa-anvita, inst. pl.</span></div>
+  <div class="word-form">In this khaṇḍa: rājasānvitaiḥ</div>
+  <p class="word-meaning lang-en">by these accompanying qualities of passion, rajas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रजोगुणाच्या या सोबतच्या गुणांनी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिपूर्णः</span>
+    <span class="word-iast">paripūrṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">pari-√pṝ, pp., nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: paripūrṇa (in paripūrṇa etaiḥ)</div>
+  <p class="word-meaning lang-en">completely filled (with these)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णपणे भरलेला (यांनी)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूतात्मा</span>
+    <span class="word-iast">bhūtātmā</span>
+  </div>
+  <div><span class="word-grammar">bhūta-ātman, nom. sg. m.</span></div>
+  <div class="word-form">In this khaṇḍa: bhūtātmā (in ityayaṃ bhūtātmā)</div>
+  <p class="word-meaning lang-en">the elemental soul</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतात्मा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नानारूपाणि</span>
+    <span class="word-iast">nānārūpāṇi</span>
+  </div>
+  <div><span class="word-grammar">nānā-rūpa, acc. pl. nt.</span></div>
+  <div class="word-form">In this khaṇḍa: nānārūpāṇi (in nānārūpāṇyāpnoti)</div>
+  <p class="word-meaning lang-en">various forms — form after form, birth after birth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाना रूपे — रूपामागून रूप, जन्मामागून जन्म</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आप्नोति</span>
+    <span class="word-iast">āpnoti</span>
+  </div>
+  <div><span class="word-grammar">verb √āp, pres. 3rd sg.</span></div>
+  <div class="word-form">In this khaṇḍa: āpnoti</div>
+  <p class="word-meaning lang-en">it attains, it assumes (the repetition āpnoti āpnoti marks the close of the prapāṭhaka, per the Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो प्राप्त करतो, धारण करतो (आप्नोति आप्नोति ही पुनरावृत्ती प्रपाठकाचा शेवट दर्शवते, दीपिकेनुसार)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Elsewhere too it is said: the elemental soul is accompanied by the qualities of darkness (tamas) — confusion, fear, despondency, sleep, sloth, old age, sorrow, hunger and thirst, niggardliness, wrath, unbelief, ignorance, envy, pitilessness, folly, shamelessness and the rest — and by the qualities of passion (rajas) — craving, fondness, attachment, greed, harmfulness, jealousy, restlessness, grasping, the pursuit of wealth, aversion to undesired objects of sense and clinging to desired ones. Filled with these and overcome by them, this elemental soul assumes form after form, birth after birth. The catalogue is recited, the Dīpikā notes, so that dispassion may arise toward the subtle body, as the preceding khaṇḍa taught it toward the gross body.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरीकडेही असे म्हटले आहे: भूतात्मा तमोगुणाच्या — गोंधळ, भीती, विषाद, झोप, आळस, वार्धक्य, शोक, भूक व तहान, कृपणता, क्रोध, अविश्वास, अज्ञान, मत्सर, निर्दयता, मूढता, निर्लज्जता इत्यादी — गुणांसह असतो, आणि रजोगुणाच्या — तृष्णा, स्नेह, आसक्ती, लोभ, हानिकारकता, ईर्ष्या, अस्वस्थता, पकड, धनाचा पाठलाग, नको असलेल्या इंद्रियविषयांबद्दल तिरस्कार व हव्या असलेल्यांना चिकटणे या — गुणांसह असतो. यांनी भरलेला व यांनी पराभूत झालेला हा भूतात्मा रूपामागून रूप, जन्मामागून जन्म धारण करतो. ही यादी सांगितली आहे, असे दीपिका नोंदवते, जेणेकरून मागील खंडाने स्थूल शरीराविषयी शिकवल्याप्रमाणे सूक्ष्म शरीराविषयीही वैराग्य उत्पन्न व्हावे.</p></div>
+
+
+
+
+<div class="pagenav"><a href="verse-15.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Khaṇḍa 3.4</div></a><a class="next" href="../prapathaka-04/verse-17.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Khaṇḍa 4.1</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Maitrāyaṇīya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">मैत्रायणीय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'maitrayaniya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
